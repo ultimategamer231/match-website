@@ -28,6 +28,9 @@ Captions and alt text for photos with voter-registration shirts stay neutral and
 - `content/*.json`: the content. Every item has `status`: `approved`, `placeholder` or `sample`.
 - `src/content/images.ts`: the image registry. Content refers to images by ID. Illustrations are `sample`.
 - `src/styles/tokens.css`: design tokens. Use them; don't hard-code colours or sizes.
+- `src/lib/forms/`: the three forms. `definitions.ts` lists the fields (one list drives browser and server checks); `spam.ts`, `email.ts` (escaping), `deliver.ts` (FORM_DELIVERY). Server action: `src/app/actions/forms.ts`.
+- `scripts/check-launch.ts`: the launch check.
+- Decisions: owner answers in `docs/DECISIONS.md`; decisions made on the owner's behalf in `docs/AUTOPILOT-DECISIONS.md` (add new ones there).
 - `brief/`, `mockup/`, `assets/`: handoff reference (git-ignored). The mock-up is the visual reference: match it, don't redesign.
 
 ## Design rules (from the approved mock-up)
@@ -46,10 +49,17 @@ npm run build          # production build (fails on invalid content)
 npm run typecheck      # TypeScript, strict
 npm run lint           # ESLint
 npm test               # unit tests (Vitest)
-npm run test:e2e       # browser tests (Playwright)
+npm run test:e2e       # browser tests (Playwright; run npm run build first)
 npm run check:launch   # lists every placeholder, sample and unapproved item; must pass before going live
 ```
 
 ## Environment
 
-`SITE_MODE` defaults to `preview`: noindex meta tag, `X-Robots-Tag` header and `robots.txt` disallowing everything. Set `live` only after `check:launch` passes and the owner confirms MATCH's approval. Forms don't send email while `FORM_DELIVERY` is `none` (the default), and the page says so.
+Variables are listed in `.env.example`. Pages are static, so changing a variable needs a redeploy. `SITE_MODE` defaults to `preview`: noindex meta tag, `X-Robots-Tag` header and `robots.txt` disallowing everything. Set `live` only after `check:launch` passes and the owner confirms MATCH's approval. Forms don't send email while `FORM_DELIVERY` is `none` (the default), and the page says so.
+
+## Working notes
+
+- Photos of children (`src/assets/photos/`) stay git-ignored while the GitHub repository is public. Remove that line from `.gitignore` only once GitHub shows the repository as private.
+- Ask the owner before creating a Vercel project, deploying for the first time, or anything that costs money.
+- Compare visual changes with the mock-up (`mockup/*.html`) at 1440, 1024, 768 and 390 px.
+- Keep `npm run typecheck`, `npm run lint`, `npm test` and `npm run test:e2e` passing after every change.
