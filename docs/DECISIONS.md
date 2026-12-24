@@ -51,3 +51,22 @@ Rejected for this version: option 2 (extra hosting and upkeep before MATCH needs
 Follow-ups raised:
 - A-12: the GitHub repository is public. Nothing from the handoff gets committed until this is settled.
 - The future editing tool: since MATCH is open to non-WordPress, option 3 is a strong candidate for version 2. To decide at handover.
+
+### Repository visibility (2026-12-24)
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| A-12 | Public GitHub repository and child photos | Owner will make `ultimategamer231/match-website` private. Handoff files stay git-ignored until GitHub reports the repository as private. | Confirmed (pending owner action) |
+
+### Round 2: goal, audience and scope (2026-12-24)
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| R2-6 | Goal in one sentence; who approves | Goal (Claude's wording, to confirm): "A protected, working demo of the MATCH website that the owner and MATCH can review and approve, and that can launch once MATCH supplies the missing content." Owner reviews each milestone first, then MATCH approves the finished demo. | Approver confirmed; goal sentence assumption |
+| R2-7 | Most important audience | Donors and partners | Confirmed |
+| R2-8 | Main visitor action | Send a partner inquiry. "Partner With Us" gets the strongest call to action where the mock-up allows, without redesigning. | Confirmed |
+| R2-9 | Deadline | Within a month (about 2027-01-24) | Confirmed |
+| R2-10 | Pages with no approved content (Our Impact, News, Leadership) | Show them in the protected demo with clearly marked placeholders, as in the mock-up. `check:launch` fails until filled, or they are hidden before launch. | Confirmed |
+| R2-11 | Languages | English only. Text kept in content files so a language can be added later. | Confirmed |
+| R2-12 | Reference websites | None; follow the mock-up. | Confirmed |
+| R2-13 | Budget for running costs | As close to free as possible. Every cost listed before any spending. | Confirmed |
