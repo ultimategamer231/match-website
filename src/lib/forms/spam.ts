@@ -8,19 +8,24 @@
  * shared store when real sending is switched on.
  */
 export const HONEYPOT_FIELD = "website";
-export const STARTED_FIELD = "startedAt";
+/** Milliseconds the form was open before sending, measured by the browser on its own clock. */
+export const ELAPSED_FIELD = "elapsedMs";
 export const MIN_FILL_MS = 2500;
 
 export function isHoneypotFilled(value: unknown): boolean {
   return typeof value === "string" && value.trim() !== "";
 }
 
-/** startedAt is set by the browser when the form appears. Without JavaScript it is absent, and the check is skipped. */
-export function isTooFast(startedAt: unknown, now = Date.now()): boolean {
-  if (typeof startedAt !== "string" || startedAt === "") return false;
-  const t = Number(startedAt);
-  if (!Number.isFinite(t)) return true;
-  return now - t < MIN_FILL_MS;
+/**
+ * elapsedMs is written by the browser just before sending: time since the form
+ * appeared, on the browser's own clock (so a wrong device clock doesn't matter).
+ * Without JavaScript it is absent, and the check is skipped.
+ */
+export function isTooFast(elapsedMs: unknown): boolean {
+  if (typeof elapsedMs !== "string" || elapsedMs === "") return false;
+  const t = Number(elapsedMs);
+  if (!Number.isFinite(t) || t < 0) return true;
+  return t < MIN_FILL_MS;
 }
 
 const WINDOW_MS = 10 * 60 * 1000;

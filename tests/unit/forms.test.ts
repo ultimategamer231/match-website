@@ -60,12 +60,12 @@ describe("spam checks", () => {
   });
 
   it("holds back forms sent too quickly, and skips the check without JavaScript", () => {
-    const now = 1_000_000;
-    expect(isTooFast(String(now - 500), now)).toBe(true);
-    expect(isTooFast(String(now - MIN_FILL_MS - 1), now)).toBe(false);
-    expect(isTooFast("", now)).toBe(false);
-    expect(isTooFast(null, now)).toBe(false);
-    expect(isTooFast("garbage", now)).toBe(true);
+    expect(isTooFast("500")).toBe(true);
+    expect(isTooFast(String(MIN_FILL_MS + 1))).toBe(false);
+    expect(isTooFast("")).toBe(false);
+    expect(isTooFast(null)).toBe(false);
+    expect(isTooFast("garbage")).toBe(true);
+    expect(isTooFast("-5")).toBe(true);
   });
 
   it("limits each address to five sends in ten minutes", () => {

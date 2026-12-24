@@ -1,9 +1,9 @@
 "use client";
 
-import { useActionState, useEffect, useId, useRef, useState } from "react";
+import { startTransition, useActionState, useEffect, useId, useRef, useState } from "react";
 import { submitForm, type FormState } from "@/app/actions/forms";
 import { forms, type FieldDef, type FormId } from "@/lib/forms/definitions";
-import { HONEYPOT_FIELD, STARTED_FIELD } from "@/lib/forms/spam";
+import { ELAPSED_FIELD, HONEYPOT_FIELD } from "@/lib/forms/spam";
 import { validateForm, type FieldErrors, type FormValues } from "@/lib/forms/validate";
 import styles from "./InquiryForm.module.css";
 
@@ -40,7 +40,8 @@ export function InquiryForm({ formId, text, notDelivered, notice }: Props) {
   const [values, setValues] = useState<FormValues>(() => valuesOf(state, formId));
   const [errors, setErrors] = useState<FieldErrors>(state.status === "invalid" ? state.errors : {});
   const [showThanks, setShowThanks] = useState(state.status === "accepted");
-  const startedRef = useRef<HTMLInputElement>(null);
+  const elapsedRef = useRef<HTMLInputElement>(null);
+  const shownAt = useRef(0);
   const summaryRef = useRef<HTMLDivElement>(null);
   const thanksRef = useRef<HTMLHeadingElement>(null);
 
@@ -58,7 +59,7 @@ export function InquiryForm({ formId, text, notDelivered, notice }: Props) {
 
   // When the form appears (and again after "Send another"), note the time for the spam timing check.
   useEffect(() => {
-    if (!showThanks && startedRef.current) startedRef.current.value = String(Date.now());
+    if (!showThanks) shownAt.current = performance.now();
   }, [showThanks]);
   useEffect(() => {
     if (showThanks) thanksRef.current?.focus();
@@ -72,13 +73,20 @@ export function InquiryForm({ formId, text, notDelivered, notice }: Props) {
     if (errors[name]) setErrors((e) => Object.fromEntries(Object.entries(e).filter(([k]) => k !== name)));
   };
 
+  // With JavaScript, send the form ourselves: React's automatic form reset after
+  // <form action> would untick checkboxes and empty hidden fields. Without
+  // JavaScript the browser posts the form to the same server action.
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (elapsedRef.current) elapsedRef.current.value = String(Math.round(performance.now() - shownAt.current));
     const result = validateForm(formId, values);
     if (!result.ok) {
-      e.preventDefault();
       setErrors(result.errors);
       requestAnimationFrame(() => summaryRef.current?.focus());
+      return;
     }
+    const data = new FormData(e.currentTarget);
+    startTransition(() => formAction(data));
   };
 
   if (showThanks) {
@@ -142,7 +150,7 @@ export function InquiryForm({ formId, text, notDelivered, notice }: Props) {
       )}
 
       <input type="hidden" name="formId" value={formId} />
-      <input ref={startedRef} type="hidden" name={STARTED_FIELD} defaultValue="" />
+      <input ref={elapsedRef} type="hidden" name={ELAPSED_FIELD} defaultValue="" />
       <div className={styles.trap} aria-hidden="true">
         <label htmlFor={`${uid}-${HONEYPOT_FIELD}`}>Leave this field empty</label>
         <input id={`${uid}-${HONEYPOT_FIELD}`} type="text" name={HONEYPOT_FIELD} tabIndex={-1} autoComplete="off" defaultValue="" />

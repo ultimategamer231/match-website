@@ -3,7 +3,7 @@
 import { headers } from "next/headers";
 import { isFormId } from "@/lib/forms/definitions";
 import { deliver } from "@/lib/forms/deliver";
-import { HONEYPOT_FIELD, STARTED_FIELD, isHoneypotFilled, isRateLimited, isTooFast } from "@/lib/forms/spam";
+import { HONEYPOT_FIELD, ELAPSED_FIELD, isHoneypotFilled, isRateLimited, isTooFast } from "@/lib/forms/spam";
 import { pickValues, validateForm, type FieldErrors, type FormValues } from "@/lib/forms/validate";
 
 export type FormState =
@@ -20,7 +20,7 @@ export async function submitForm(_prev: FormState, formData: FormData): Promise<
 
   // A filled hidden field means a bot. Pretend success and discard it.
   if (isHoneypotFilled(formData.get(HONEYPOT_FIELD))) return { status: "accepted", delivered: false };
-  if (isTooFast(formData.get(STARTED_FIELD))) return { status: "error", reason: "too-fast", values };
+  if (isTooFast(formData.get(ELAPSED_FIELD))) return { status: "error", reason: "too-fast", values };
 
   const result = validateForm(id, values);
   if (!result.ok) return { status: "invalid", errors: result.errors, values };

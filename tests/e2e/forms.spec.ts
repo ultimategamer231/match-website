@@ -1,11 +1,13 @@
 import { expect, test, type Page } from "@playwright/test";
 
-/** Pretend the form has been open for a while, as a person would (spam timing check). */
+/** Pretend the form has been open for a minute, as a person would (spam timing check). */
 async function actLikeAPerson(page: Page) {
-  await page.evaluate(() => {
-    document.querySelectorAll<HTMLInputElement>('input[name="startedAt"]').forEach((i) => (i.value = String(Date.now() - 60_000)));
-  });
+  await page.clock.fastForward(60_000);
 }
+
+test.beforeEach(async ({ page }) => {
+  await page.clock.install();
+});
 
 async function fillContact(page: Page, overrides: Record<string, string> = {}) {
   const v = { name: "Test Person", email: "test@example.com", subject: "A question", message: "Hello MATCH, this is a test message.", ...overrides };
@@ -61,16 +63,28 @@ test.describe("contact form", () => {
     await expect(page.getByLabel("Full Name")).toHaveValue("");
   });
 
+  test("a device clock that is far ahead doesn't block sending", async ({ page }) => {
+    await page.clock.setSystemTime(new Date(Date.now() + 3 * 60 * 60 * 1000));
+    await page.goto("/contact-us");
+    await fillContact(page);
+    await page.getByLabel("I have read the privacy notice.").check();
+    await actLikeAPerson(page);
+    await page.getByRole("button", { name: "Send message" }).click();
+    await expect(page.getByRole("heading", { name: "Thank you" })).toBeVisible();
+  });
+
   test("a form sent within seconds of opening is held back with a friendly message", async ({ page }) => {
     await page.goto("/contact-us");
     await fillContact(page);
     await page.getByLabel("I have read the privacy notice.").check();
-    await page.evaluate(() => {
-      document.querySelector<HTMLInputElement>('input[name="startedAt"]')!.value = String(Date.now());
-    });
     await page.getByRole("button", { name: "Send message" }).click();
     await expect(page.getByRole("alert", { name: "There is a problem" })).toContainText("That was very quick");
-    await expect(page.getByLabel("Message", { exact: true })).toHaveValue("Hello MATCH, this is a test message.");
+    // A second attempt is still timed (the field is refilled on every send), and passes once time has gone by.
+    await page.getByRole("button", { name: "Send message" }).click();
+    await expect(page.getByRole("alert", { name: "There is a problem" })).toContainText("That was very quick");
+    await actLikeAPerson(page);
+    await page.getByRole("button", { name: "Send message" }).click();
+    await expect(page.getByRole("heading", { name: "Thank you" })).toBeVisible();
   });
 
   test("a filled spam trap is discarded without telling the bot", async ({ page }) => {
@@ -83,6 +97,15 @@ test.describe("contact form", () => {
     });
     await page.getByRole("button", { name: "Send message" }).click();
     await expect(page.getByRole("heading", { name: "Thank you" })).toBeVisible();
+  });
+
+  test("after a reply from the server, the tick box stays ticked", async ({ page }) => {
+    await page.goto("/contact-us");
+    await fillContact(page);
+    await page.getByLabel("I have read the privacy notice.").check();
+    await page.getByRole("button", { name: "Send message" }).click(); // too fast: server says try again
+    await expect(page.getByRole("alert", { name: "There is a problem" })).toContainText("That was very quick");
+    await expect(page.getByLabel("I have read the privacy notice.")).toBeChecked();
   });
 
   test("sending failure: says so and keeps the message", async ({ page }) => {
