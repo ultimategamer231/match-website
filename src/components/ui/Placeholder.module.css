@@ -1,0 +1,27 @@
+.placeholder {
+  margin: 0;
+}
+
+.box,
+.inline {
+  border: 2px dashed var(--color-placeholder-line);
+  border-radius: 16px;
+  background: var(--color-placeholder-fill);
+  color: var(--color-placeholder-text);
+}
+
+.box {
+  padding: 20px 24px;
+}
+
+.inline {
+  padding: 12px 18px;
+}
+
+.onDark {
+  align-self: flex-start;
+  padding: 4px 10px;
+  border: 1.5px dashed var(--color-gold);
+  border-radius: 8px;
+  color: var(--color-placeholder-on-dark);
+}

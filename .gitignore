@@ -1,6 +1,23 @@
-# Handoff material: photos of children, unapproved text and the brief.
+# Dependencies and build output
+/node_modules
+/.next/
+/out/
+/coverage
+/playwright-report/
+/test-results/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# Local environment files (secrets never go in Git)
+.env
+.env*.local
+
+# Handoff material: original photos, brief and mock-up.
 # Kept out of Git while the GitHub repository is public. See docs/DECISIONS.md (A-12).
 /brief/
 /mockup/
 /assets/
 /CLAUDE-CODE-PROMPT.md
+# Site images (photos of children) also stay out until the repository is private.
+/src/assets/photos/

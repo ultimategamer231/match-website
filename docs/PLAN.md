@@ -1,6 +1,6 @@
 # Plan: MATCH Inc. website, first version
 
-Status: **draft, awaiting owner approval** (2026-12-24)
+Status: **approved by the owner** (2026-12-24)
 Decisions referenced as R1-1, A-12 and so on are in `docs/DECISIONS.md`.
 
 ---

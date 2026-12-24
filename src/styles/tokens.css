@@ -1,0 +1,79 @@
+/* MATCH design tokens, from the approved mock-up (build prompt section 8).
+   Use these everywhere; never hard-code a colour or size in a component. */
+:root {
+  /* Colour */
+  --color-blue: #123b82;
+  --color-navy: #0b2756;
+  --color-green: #078b3d;
+  --color-green-dark: #056530;
+  --color-green-darker: #04502a;
+  --color-gold: #f4c51d;
+  --color-white: #ffffff;
+  --color-ink: #16233f;
+  --color-muted: #3f4a63;
+
+  --color-tint-blue: #eef3fb;
+  --color-tint-blue-strong: #dce6f6;
+  --color-tint-green-strong: #d7eddf;
+  --color-tint-green: #e9f4ec;
+  --color-tint-gold: #fce9a0;
+  --color-tint-grey: #f5f7fb;
+
+  --color-placeholder-fill: #fff8dc;
+  --color-placeholder-line: #9a7400;
+  --color-placeholder-text: #4a3900;
+  --color-placeholder-on-dark: #ffe88a;
+
+  --color-error-text: #8a1016;
+  --color-error-fill: #fde7e7;
+
+  --color-footer-rule: #3a5488;
+  --color-footer-muted: #d5def0;
+  --color-border: #c9d5ea;
+
+  /* Type */
+  --font-body: var(--font-atkinson), Verdana, sans-serif;
+  --text-hero: 60px;
+  --text-h1: 64px;
+  --text-h2: 48px;
+  --text-h2-welcome: 60px;
+  --text-lead: 21px;
+  --text-body: 18px;
+  --text-small: 16px;
+  --text-label: 14px;
+  --leading-body: 1.55;
+  --leading-tight: 1.05;
+
+  /* Shape */
+  --radius-button: 14px;
+  --radius-card: 20px;
+  --radius-card-large: 28px;
+  --radius-pill: 999px;
+  --ring-white: 10px;
+  --ring-gold: 5px;
+
+  /* Space */
+  --content-width: 1312px;
+  --gutter: 64px;
+  --section-padding: 104px;
+  --button-height: 52px;
+  --target-min: 44px;
+
+  /* Elevation */
+  --shadow-menu: 0 24px 40px rgba(12, 42, 94, 0.22);
+
+  /* Breakpoints (for reference; CSS media queries cannot read variables):
+     menu collapses below 1160px, main layout change at 820px */
+}
+
+@media (max-width: 820px) {
+  :root {
+    --text-hero: 38px;
+    --text-h1: 40px;
+    --text-h2: 34px;
+    --text-h2-welcome: 34px;
+    --text-lead: 19px;
+    --gutter: 20px;
+    --section-padding: 56px;
+  }
+}

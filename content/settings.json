@@ -1,0 +1,50 @@
+{
+  "name": "Make the Children Happy (MATCH) Inc.",
+  "shortName": "MATCH Inc.",
+  "tagline": "Make the Children Happy",
+  "motto": "Making the Difference through Action",
+  "country": "Liberia",
+  "mission": {
+    "text": "MATCH seeks to promote a solid and versatile foundation for less fortunate children and to restore Hope, Rights and Dignity through a holistic, caring support system and participatory child development programs.",
+    "original": "MATCH seeks to promote solid and versatile foundation for less fortunate children and restore Hope, Rights and Dignity through a holistic caring support system and participatory children development programs.",
+    "status": "approved"
+  },
+  "vision": {
+    "text": "MATCH will serve as the bedrock for transforming less fortunate children into functional and useful young people and adults in society.",
+    "original": "MATCH will serve as bedrock for the transformation of less fortunate children into functional and useful youth/Adult in society.",
+    "status": "approved"
+  },
+  "goal": {
+    "text": "MATCH's goal is to respond to the health, psychosocial and developmental needs of vulnerable children, and to strengthen parents and community-based organizations to respond to those needs.",
+    "original": "MATCH Goal is to respond to the health, psychosocial and developmental needs of vulnerable children and strengthen parents/Community Based Organizations to respond to the needs of vulnerable children.",
+    "status": "approved"
+  },
+  "contact": {
+    "address": { "value": "[Office address]", "status": "placeholder" },
+    "telephone": { "value": "[Telephone]", "status": "placeholder" },
+    "email": { "value": "[Email address]", "status": "placeholder" },
+    "social": { "value": "[Social media links]", "status": "placeholder" }
+  },
+  "policies": [
+    { "label": "[Privacy Policy, awaiting approval]", "status": "placeholder" },
+    { "label": "[Child Safeguarding Policy, awaiting approval]", "status": "placeholder" }
+  ],
+  "mainNav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About Us", "href": "/about-us" },
+    { "label": "Our Programs", "href": "/programs" },
+    { "label": "Our Impact", "href": "/our-impact" },
+    { "label": "News & Stories", "href": "/news" },
+    { "label": "Gallery", "href": "/gallery" },
+    { "label": "Get Involved", "href": "/get-involved" },
+    { "label": "Contact Us", "href": "/contact-us" }
+  ],
+  "footerLinks": [
+    { "label": "About Us", "href": "/about-us" },
+    { "label": "Our Impact", "href": "/our-impact" },
+    { "label": "News & Stories", "href": "/news" },
+    { "label": "Gallery", "href": "/gallery" },
+    { "label": "Get Involved", "href": "/get-involved" },
+    { "label": "Contact Us", "href": "/contact-us" }
+  ]
+}
