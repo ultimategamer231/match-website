@@ -1,0 +1,49 @@
+.grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 40px 32px;
+}
+
+.member {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.photoWrap {
+  position: relative;
+}
+
+.photo {
+  width: 100%;
+  aspect-ratio: 1 / 1.12;
+  border-radius: 160px 160px 18px 18px;
+}
+
+.photoLabel {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  padding: 3px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--color-navy);
+  color: var(--color-white);
+  font-size: var(--text-label);
+  line-height: 1.5;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.name {
+  margin-top: 8px;
+  font-size: 22px;
+  color: var(--color-blue);
+}
+
+.bio {
+  color: var(--color-muted);
+}

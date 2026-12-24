@@ -4,8 +4,11 @@ import { formatDate } from "@/lib/format";
 import { ContentImage } from "@/components/ui/ContentImage";
 import styles from "./NewsCard.module.css";
 
+/** A post, or a placeholder card shaped like one (category may be "[Category]"). */
+export type NewsCardPost = Omit<NewsPost, "category"> & { category: string };
+
 type Props = {
-  post: NewsPost;
+  post: NewsCardPost;
   headingLevel?: "h2" | "h3";
   /** Where "Read more" goes. Omit for no link (no article pages yet: R3-20). */
   readMoreHref?: string;

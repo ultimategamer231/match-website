@@ -1,0 +1,54 @@
+[
+  {
+    "id": "team-member-1",
+    "name": {
+      "value": "[Full name]",
+      "status": "placeholder"
+    },
+    "role": {
+      "value": "[Role or title]",
+      "status": "placeholder"
+    },
+    "headshot": "headshot-outline-1",
+    "status": "placeholder"
+  },
+  {
+    "id": "team-member-2",
+    "name": {
+      "value": "[Full name]",
+      "status": "placeholder"
+    },
+    "role": {
+      "value": "[Role or title]",
+      "status": "placeholder"
+    },
+    "headshot": "headshot-outline-2",
+    "status": "placeholder"
+  },
+  {
+    "id": "team-member-3",
+    "name": {
+      "value": "[Full name]",
+      "status": "placeholder"
+    },
+    "role": {
+      "value": "[Role or title]",
+      "status": "placeholder"
+    },
+    "headshot": "headshot-outline-3",
+    "status": "placeholder"
+  },
+  {
+    "id": "team-member-4",
+    "name": {
+      "value": "[Full name]",
+      "status": "placeholder"
+    },
+    "role": {
+      "value": "[Role or title]",
+      "status": "placeholder"
+    },
+    "headshot": "headshot-outline-4",
+    "status": "placeholder"
+  }
+]

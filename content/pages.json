@@ -9,23 +9,152 @@
       "text": "Make the Children Happy (MATCH) Inc. is committed to promoting the well-being, rights, dignity, and development of vulnerable and less fortunate children in Liberia. Through holistic care, community participation, health promotion, education awareness, psychosocial support, and livelihood development, we work toward a future where every child has the opportunity to grow, learn, and thrive.",
       "image": "community-snack-sharing",
       "buttons": [
-        { "label": "Discover Our Work", "href": "/programs" },
-        { "label": "Support Our Mission", "href": "/get-involved#support" },
-        { "label": "Partner With Us", "href": "/get-involved#partner" }
+        {
+          "label": "Discover Our Work",
+          "href": "/programs"
+        },
+        {
+          "label": "Support Our Mission",
+          "href": "/get-involved#support"
+        },
+        {
+          "label": "Partner With Us",
+          "href": "/get-involved#partner"
+        }
       ]
     },
     "welcome": {
-      "headingLines": ["Building Hope.", "Restoring Dignity.", "Transforming Lives."],
+      "headingLines": [
+        "Building Hope.",
+        "Restoring Dignity.",
+        "Transforming Lives."
+      ],
       "approach": "MATCH takes a holistic and participatory approach. We respond to children's health, psychosocial and developmental needs together, and we work with the parents and community-based organizations around them.",
-      "aboutLink": { "label": "Read about who we are", "href": "/about-us" }
+      "aboutLink": {
+        "label": "Read about who we are",
+        "href": "/about-us"
+      }
     },
-    "programs": { "heading": "Our five program areas", "link": { "label": "See all programs", "href": "/programs" } },
-    "news": { "heading": "Latest news and stories", "link": { "label": "See all news", "href": "/news" } },
+    "programs": {
+      "heading": "Our five program areas",
+      "link": {
+        "label": "See all programs",
+        "href": "/programs"
+      }
+    },
+    "news": {
+      "heading": "Latest news and stories",
+      "link": {
+        "label": "See all news",
+        "href": "/news"
+      }
+    },
     "cta": {
       "heading": "Together, We Can Make a Difference.",
       "text": "Volunteer your time, partner with us, or talk to us about supporting our mission.",
-      "primary": { "label": "Get involved", "href": "/get-involved" },
-      "secondary": { "label": "Contact us", "href": "/contact-us" }
+      "primary": {
+        "label": "Get involved",
+        "href": "/get-involved"
+      },
+      "secondary": {
+        "label": "Contact us",
+        "href": "/contact-us"
+      }
+    }
+  },
+  "about": {
+    "seo": {
+      "title": "About Us",
+      "description": "Who MATCH is: our mission, vision and goal, our story, and the people behind Make the Children Happy (MATCH) Inc. in Liberia."
+    },
+    "banner": {
+      "title": "Who We Are",
+      "intro": "MATCH works in Liberia to respond to the needs of vulnerable children, and to strengthen the parents and community-based organizations who care for them.",
+      "image": "independence-day-program",
+      "imageFocus": "30% 12%"
+    },
+    "story": {
+      "heading": "Our story",
+      "image": "archive-group-photo",
+      "paragraphs": [
+        "MATCH stands for Make the Children Happy. Our motto, “Making the Difference through Action,” guides our work."
+      ],
+      "history": {
+        "value": "[Approved history of MATCH, including the year it was established]",
+        "status": "placeholder"
+      },
+      "registration": {
+        "value": "[Registration details, if MATCH chooses to publish them]",
+        "status": "placeholder"
+      }
+    },
+    "values": {
+      "heading": "Our core values",
+      "content": {
+        "value": "[Core values, once MATCH approves them]",
+        "status": "placeholder"
+      }
+    },
+    "team": {
+      "heading": "Leadership and team"
+    },
+    "cta": {
+      "heading": "Work alongside us",
+      "text": "We welcome volunteers and partner organizations who share our mission.",
+      "primary": {
+        "label": "Get involved",
+        "href": "/get-involved"
+      },
+      "secondary": {
+        "label": "Contact us",
+        "href": "/contact-us"
+      }
+    }
+  },
+  "programs": {
+    "seo": {
+      "title": "Our Programs",
+      "description": "MATCH's five connected program areas respond to children's health, psychosocial and developmental needs in Liberia."
+    },
+    "banner": {
+      "title": "Our Programs",
+      "intro": "Five connected areas of work that respond to children's health, psychosocial and developmental needs."
+    },
+    "moreLinkLabel": "More about this program",
+    "cta": {
+      "heading": "Work with us on a program",
+      "text": "We welcome NGOs, community groups, institutions and development organizations.",
+      "primary": {
+        "label": "Partner with us",
+        "href": "/get-involved#partner"
+      },
+      "secondary": {
+        "label": "Contact us",
+        "href": "/contact-us"
+      }
+    }
+  },
+  "program": {
+    "whyHeading": "Why this program",
+    "focusHeading": "What we focus on",
+    "activitiesHeading": "Activities",
+    "navHeading": "Our five programs",
+    "relatedHeading": "Related news",
+    "safeguarding": {
+      "heading": "Protecting children",
+      "text": "Please do not send a child's name, health information or personal story through this website."
+    },
+    "cta": {
+      "heading": "Support this program",
+      "text": "Ask us about partnering, volunteering or offering technical support.",
+      "primary": {
+        "label": "Partner with us",
+        "href": "/get-involved#partner"
+      },
+      "secondary": {
+        "label": "Contact us",
+        "href": "/contact-us"
+      }
     }
   }
 }

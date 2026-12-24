@@ -13,7 +13,7 @@ export function Hero({ hero }: { hero: HomePage["hero"] }) {
           {hero.heading}
         </h1>
         <p className={styles.text}>{hero.text}</p>
-        <ButtonRow className={styles.buttons}>
+        <ButtonRow className={styles.buttons} stretch>
           {primary && (
             <ButtonLink href={primary.href} variant="gold" size="large">
               {primary.label}

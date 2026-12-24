@@ -153,3 +153,10 @@ Checked 2026-12-24: Vercel Terms of Service section 4 says "You shall only use t
 | R8-48 | Detail in updates | Plain and short. Technical detail goes in the docs. | Confirmed |
 | R8-49 | Check-ins | After the home page, after each page group, and at the final preview. | Confirmed |
 | R8-50 | Coding preferences | None; Claude decides (Next.js, TypeScript, CSS Modules). Nothing else to add. | Confirmed |
+
+### Build check-ins
+
+| # | Check-in | Outcome | Date |
+|---|---|---|---|
+| C-1 | Plan (`docs/PLAN.md`) | Approved by owner | 2026-12-24 |
+| C-2 | Home page (milestone 2), reviewed from screenshots | Approved by owner. Hero keeps the mock-up's button order ("Discover Our Work" in gold). | 2026-12-24 |

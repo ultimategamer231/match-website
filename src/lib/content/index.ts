@@ -11,15 +11,21 @@ import settingsData from "@content/settings.json";
 import programsData from "@content/programs.json";
 import newsData from "@content/news.json";
 import pagesData from "@content/pages.json";
+import teamData from "@content/team.json";
 import {
   newsPostsSchema,
   pagesSchema,
   programsSchema,
   siteSettingsSchema,
+  teamSchema,
+  type AboutPage,
   type HomePage,
   type NewsPost,
   type Program,
+  type ProgramPage,
+  type ProgramsPage,
   type SiteSettings,
+  type TeamMember,
 } from "./schemas";
 
 function parse<T extends z.ZodType>(schema: T, data: unknown, file: string): z.infer<T> {
@@ -35,8 +41,26 @@ const programs = parse(programsSchema, programsData, "programs.json");
 const news = parse(newsPostsSchema, newsData, "news.json");
 const pages = parse(pagesSchema, pagesData, "pages.json");
 
+const team = parse(teamSchema, teamData, "team.json");
+
 export function getHomePage(): HomePage {
   return pages.home;
+}
+
+export function getAboutPage(): AboutPage {
+  return pages.about;
+}
+
+export function getProgramsPage(): ProgramsPage {
+  return pages.programs;
+}
+
+export function getProgramPage(): ProgramPage {
+  return pages.program;
+}
+
+export function getTeam(): TeamMember[] {
+  return team;
 }
 
 export function getSiteSettings(): SiteSettings {
@@ -65,4 +89,11 @@ export function getLatestNews(count = 3): NewsPost[] {
   return getNewsPosts().slice(0, count);
 }
 
-export type { HomePage, NewsPost, Program, SiteSettings };
+/** Newest posts in one news category (used for "Related news" on program pages). */
+export function getNewsByCategory(category: NewsPost["category"], count = 3): NewsPost[] {
+  return getNewsPosts()
+    .filter((p) => p.category === category)
+    .slice(0, count);
+}
+
+export type { AboutPage, HomePage, NewsPost, Program, ProgramPage, ProgramsPage, SiteSettings, TeamMember };

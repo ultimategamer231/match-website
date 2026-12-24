@@ -21,6 +21,7 @@ export function ButtonLink({ href, children, variant = "blue", size = "default",
   );
 }
 
-export function ButtonRow({ children, className }: { children: ReactNode; className?: string }) {
-  return <div className={[styles.row, className].filter(Boolean).join(" ")}>{children}</div>;
+/** stretch: buttons go full width on phones (home page only, as in the mock-up). */
+export function ButtonRow({ children, className, stretch }: { children: ReactNode; className?: string; stretch?: boolean }) {
+  return <div className={[styles.row, stretch ? styles.stretch : "", className].filter(Boolean).join(" ")}>{children}</div>;
 }

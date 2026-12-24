@@ -1,0 +1,19 @@
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-small);
+}
+
+.item {
+  display: flex;
+  gap: 12px;
+}
+
+.link,
+.link:hover {
+  color: var(--color-white);
+}

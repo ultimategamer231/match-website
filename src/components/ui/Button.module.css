@@ -68,7 +68,7 @@
 }
 
 @media (max-width: 820px) {
-  .row > .button {
+  .stretch > .button {
     width: 100%;
   }
 }

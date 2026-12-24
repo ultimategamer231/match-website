@@ -1,0 +1,106 @@
+.h2 {
+  font-size: 38px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--color-blue);
+}
+
+.main {
+  padding: 96px 0 104px;
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 56px 72px;
+}
+
+.content {
+  flex: 999 1 560px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.block:first-child {
+  gap: 16px;
+}
+
+.why {
+  max-width: 720px;
+  font-size: 20px;
+}
+
+.activityGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 20px;
+}
+
+.activityImage {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border-radius: 18px;
+}
+
+.aside {
+  flex: 1 1 330px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.safeguarding {
+  padding: 24px 26px;
+  border-radius: 16px;
+  background: var(--color-tint-green-strong);
+}
+
+.safeguarding p {
+  font-size: 17px;
+}
+
+.safeguardingHeading {
+  margin-bottom: 6px;
+  font-size: 20px;
+  color: var(--color-green-darker);
+}
+
+.related {
+  padding: 80px 0 88px;
+  background: var(--color-tint-grey);
+}
+
+.relatedStack {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 40px 32px;
+}
+
+@media (max-width: 820px) {
+  .h2 {
+    font-size: var(--text-h2);
+  }
+  .main,
+  .related {
+    padding: var(--section-padding) 0;
+  }
+  .relatedStack {
+    gap: 32px;
+  }
+}

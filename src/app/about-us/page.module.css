@@ -1,0 +1,140 @@
+.h2 {
+  font-size: var(--text-h2);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--color-blue);
+}
+
+.lead {
+  font-size: 20px;
+}
+
+/* Mission, vision, goal */
+.statements {
+  padding: 96px 0 0;
+}
+
+.statementGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr));
+  gap: 24px;
+}
+
+.statement {
+  padding: 40px;
+  border-radius: var(--radius-card-large);
+}
+
+.statement p {
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.statementHeading {
+  margin-bottom: 12px;
+  font-size: 26px;
+}
+
+.mission {
+  grid-column: 1 / -1;
+  padding: 56px;
+  background: var(--color-gold);
+  color: var(--color-navy);
+}
+
+.mission .statementHeading {
+  margin-bottom: 14px;
+}
+
+.statement .missionText {
+  max-width: 1080px;
+  font-size: clamp(22px, 2.4vw, 33px);
+  line-height: 1.32;
+  font-weight: 600;
+}
+
+.vision {
+  background: var(--color-tint-green-strong);
+}
+
+.vision .statementHeading {
+  color: var(--color-green-darker);
+}
+
+.goal {
+  background: var(--color-tint-blue-strong);
+}
+
+.goal .statementHeading {
+  color: var(--color-blue);
+}
+
+/* Story */
+.story {
+  padding: 104px 0 112px;
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  gap: 44px 72px;
+  align-items: center;
+}
+
+.storyImage {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-card-large);
+}
+
+.storyText {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Values */
+.values {
+  padding: 72px 0;
+  background: var(--color-tint-blue);
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  gap: 28px 72px;
+  align-items: center;
+}
+
+.valuesContent {
+  font-size: 20px;
+}
+
+p.valuesContent[data-status="placeholder"] {
+  padding: 32px 28px;
+}
+
+/* Team */
+.team {
+  padding: 104px 0 112px;
+}
+
+.teamStack {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+@media (max-width: 820px) {
+  .statements {
+    padding: var(--section-padding) 0;
+  }
+  .mission {
+    grid-column: auto;
+  }
+  .story,
+  .values,
+  .team {
+    padding: var(--section-padding) 0;
+  }
+}

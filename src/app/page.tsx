@@ -43,7 +43,7 @@ export default function HomePage() {
         </Container>
       </section>
 
-      <CtaBand cta={home.cta} withLogo large />
+      <CtaBand cta={home.cta} variant="home" />
     </>
   );
 }

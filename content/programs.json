@@ -6,12 +6,27 @@
     "cardText": "Health and hygiene awareness among children, parents and communities.",
     "summary": "We promote health and hygiene awareness among children, parents and communities.",
     "why": "Responding to children's health needs is part of MATCH's goal. This program shares practical health and hygiene knowledge with children, and with the parents and communities who care for them.",
-    "focus": ["Personal hygiene education", "Healthy living practices", "Community health awareness"],
-    "activities": { "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]", "status": "placeholder" },
+    "focus": [
+      "Personal hygiene education",
+      "Healthy living practices",
+      "Community health awareness"
+    ],
+    "activities": {
+      "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]",
+      "status": "placeholder"
+    },
     "overviewImage": "health-supplies-group",
+    "overviewImageFocus": "70% 40%",
     "bannerImage": "health-supplies-group-close",
-    "activityImages": ["health-supplies-table", "sample-hand-washing"],
-    "relatedImages": ["sample-announcement", "sample-workshop", "sample-partners"],
+    "activityImages": [
+      "health-supplies-table",
+      "sample-hand-washing"
+    ],
+    "relatedImages": [
+      "sample-announcement",
+      "sample-workshop",
+      "sample-partners"
+    ],
     "showSafeguardingNote": false,
     "galleryCategory": "Health and Hygiene",
     "newsCategory": "Health & Hygiene",
@@ -25,12 +40,26 @@
     "cardText": "Family and community participation in children's learning and development.",
     "summary": "We promote awareness of children's educational needs, encourage family and community participation, and support children's learning and development.",
     "why": "Children learn best when the people around them understand what they need. This program brings families and communities into that effort.",
-    "focus": ["Awareness of children's educational needs", "Family and community participation", "Support for children's learning and development"],
-    "activities": { "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]", "status": "placeholder" },
+    "focus": [
+      "Awareness of children's educational needs",
+      "Family and community participation",
+      "Support for children's learning and development"
+    ],
+    "activities": {
+      "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]",
+      "status": "placeholder"
+    },
     "overviewImage": "sample-reading-under-tree",
     "bannerImage": "sample-classroom",
-    "activityImages": ["sample-reading-under-tree", "sample-drawing-together"],
-    "relatedImages": ["sample-workshop", "sample-announcement", "sample-play"],
+    "activityImages": [
+      "sample-reading-under-tree",
+      "sample-drawing-together"
+    ],
+    "relatedImages": [
+      "sample-workshop",
+      "sample-announcement",
+      "sample-play"
+    ],
     "showSafeguardingNote": false,
     "galleryCategory": "Education Awareness",
     "newsCategory": "Education",
@@ -44,12 +73,28 @@
     "cardText": "Supportive care that promotes children's protection, dignity and rights.",
     "summary": "We offer supportive care, trauma-healing activities and social support that promote children's protection, dignity and rights.",
     "why": "This program exists to restore hope, rights and dignity through care that treats every child with respect.",
-    "focus": ["Supportive care", "Trauma-healing activities", "Social support services", "Children's protection, dignity and rights"],
-    "activities": { "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]", "status": "placeholder" },
+    "focus": [
+      "Supportive care",
+      "Trauma-healing activities",
+      "Social support services",
+      "Children's protection, dignity and rights"
+    ],
+    "activities": {
+      "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]",
+      "status": "placeholder"
+    },
     "overviewImage": "sample-play",
+    "overviewImageFocus": "50% 60%",
     "bannerImage": "sample-drawing-together",
-    "activityImages": ["sample-play", "sample-group-circle"],
-    "relatedImages": ["sample-partners", "sample-one-to-one-talk", "sample-announcement"],
+    "activityImages": [
+      "sample-play",
+      "sample-group-circle"
+    ],
+    "relatedImages": [
+      "sample-partners",
+      "sample-one-to-one-talk",
+      "sample-announcement"
+    ],
     "showSafeguardingNote": true,
     "galleryCategory": "Trauma Healing and Social Services",
     "newsCategory": "Child Development",
@@ -63,12 +108,29 @@
     "cardText": "Emotional support, counseling, confidence and self-esteem development.",
     "summary": "We provide emotional and psychosocial support and counseling, and help build confidence and self-esteem.",
     "why": "This program responds to children's emotional and social needs, and to the environments they grow up in.",
-    "focus": ["Emotional and psychosocial support", "Counseling", "Confidence and self-esteem development", "Social participation", "Supportive environments"],
-    "activities": { "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]", "status": "placeholder" },
+    "focus": [
+      "Emotional and psychosocial support",
+      "Counseling",
+      "Confidence and self-esteem development",
+      "Social participation",
+      "Supportive environments"
+    ],
+    "activities": {
+      "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]",
+      "status": "placeholder"
+    },
     "overviewImage": "sample-one-to-one-talk",
+    "overviewImageFocus": "50% 30%",
     "bannerImage": "sample-one-to-one-talk",
-    "activityImages": ["sample-group-circle", "sample-drawing-together"],
-    "relatedImages": ["sample-announcement", "sample-workshop", "sample-play"],
+    "activityImages": [
+      "sample-group-circle",
+      "sample-drawing-together"
+    ],
+    "relatedImages": [
+      "sample-announcement",
+      "sample-workshop",
+      "sample-play"
+    ],
     "showSafeguardingNote": true,
     "galleryCategory": "Psychosocial Support",
     "newsCategory": "Child Development",
@@ -82,12 +144,27 @@
     "cardText": "Practical skills that strengthen parents, caregivers and communities.",
     "summary": "We support practical skills development and livelihood opportunities that strengthen parents, caregivers and communities.",
     "why": "Stronger households are better able to respond to children's needs. This program works with the adults in a child's life.",
-    "focus": ["Practical skills development", "Livelihood opportunities", "Stronger parents, caregivers and communities"],
-    "activities": { "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]", "status": "placeholder" },
+    "focus": [
+      "Practical skills development",
+      "Livelihood opportunities",
+      "Stronger parents, caregivers and communities"
+    ],
+    "activities": {
+      "value": "[Verified activities for this program: what took place, the date, and the location at a safe level of detail]",
+      "status": "placeholder"
+    },
     "overviewImage": "sample-vegetable-garden",
+    "overviewImageFocus": "50% 6%",
     "bannerImage": "sample-sewing",
-    "activityImages": ["sample-vegetable-garden", "sample-workshop"],
-    "relatedImages": ["sample-partners", "sample-announcement", "sample-classroom"],
+    "activityImages": [
+      "sample-vegetable-garden",
+      "sample-workshop"
+    ],
+    "relatedImages": [
+      "sample-partners",
+      "sample-announcement",
+      "sample-classroom"
+    ],
     "showSafeguardingNote": false,
     "galleryCategory": "Livelihood and Skills Training",
     "newsCategory": "Training & Workshops",

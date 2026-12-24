@@ -1,0 +1,15 @@
+.list {
+  padding: 96px 0 112px;
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 88px;
+}
+
+@media (max-width: 820px) {
+  .list {
+    padding: var(--section-padding) 0;
+  }
+}

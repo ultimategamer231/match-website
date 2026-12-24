@@ -1,0 +1,43 @@
+.nav {
+  padding: 26px 18px;
+  border: 2px solid var(--color-border);
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.heading {
+  margin: 0 0 8px;
+  padding: 0 14px;
+  font-size: 22px;
+  color: var(--color-blue);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 72px; /* the mock-up's 60px plus its 6px padding */
+  padding: 6px 14px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-blue);
+}
+
+.link:hover {
+  background: var(--color-tint-blue);
+  color: var(--color-navy);
+}
+
+.current,
+.current:hover {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.icon {
+  flex: none;
+}

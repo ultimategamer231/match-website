@@ -86,6 +86,8 @@ export const programSchema = z.object({
   focus: z.array(z.string().min(1)).min(1),
   activities: fieldSchema,
   overviewImage: imageIdSchema,
+  /** Crop point for the overview image (CSS object-position), from the mock-up. */
+  overviewImageFocus: z.string().optional(),
   bannerImage: imageIdSchema,
   activityImages: z.array(imageIdSchema),
   relatedImages: z.array(imageIdSchema).length(3),
@@ -148,4 +150,63 @@ export const homePageSchema = z.object({
 });
 export type HomePage = z.infer<typeof homePageSchema>;
 
-export const pagesSchema = z.object({ home: homePageSchema });
+const bannerSchema = z.object({
+  title: z.string().min(1),
+  intro: z.string().min(1),
+  image: imageIdSchema.optional(),
+  imageFocus: z.string().optional(),
+});
+
+export const aboutPageSchema = z.object({
+  seo: seoSchema,
+  banner: bannerSchema,
+  story: z.object({
+    heading: z.string().min(1),
+    image: imageIdSchema,
+    paragraphs: z.array(z.string().min(1)),
+    history: fieldSchema,
+    registration: fieldSchema,
+  }),
+  values: z.object({ heading: z.string().min(1), content: fieldSchema }),
+  team: z.object({ heading: z.string().min(1) }),
+  cta: ctaSchema,
+});
+export type AboutPage = z.infer<typeof aboutPageSchema>;
+
+export const programsPageSchema = z.object({
+  seo: seoSchema,
+  banner: bannerSchema,
+  moreLinkLabel: z.string().min(1),
+  cta: ctaSchema,
+});
+export type ProgramsPage = z.infer<typeof programsPageSchema>;
+
+/** Text shared by the five program pages. */
+export const programPageSchema = z.object({
+  whyHeading: z.string().min(1),
+  focusHeading: z.string().min(1),
+  activitiesHeading: z.string().min(1),
+  navHeading: z.string().min(1),
+  relatedHeading: z.string().min(1),
+  safeguarding: z.object({ heading: z.string().min(1), text: z.string().min(1) }),
+  cta: ctaSchema,
+});
+export type ProgramPage = z.infer<typeof programPageSchema>;
+
+export const pagesSchema = z.object({
+  home: homePageSchema,
+  about: aboutPageSchema,
+  programs: programsPageSchema,
+  program: programPageSchema,
+});
+
+export const teamMemberSchema = z.object({
+  id: slug,
+  name: fieldSchema,
+  role: fieldSchema,
+  bio: fieldSchema.optional(),
+  headshot: imageIdSchema,
+  status: statusSchema,
+});
+export type TeamMember = z.infer<typeof teamMemberSchema>;
+export const teamSchema = z.array(teamMemberSchema);
