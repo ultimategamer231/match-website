@@ -97,3 +97,55 @@ export const programSchema = z.object({
 });
 export type Program = z.infer<typeof programSchema>;
 export const programsSchema = z.array(programSchema).length(5);
+
+export const newsPostSchema = z.object({
+  id: slug,
+  title: z.string().min(1),
+  excerpt: z.string().min(1),
+  category: newsCategorySchema,
+  /** ISO date (YYYY-MM-DD), or null while MATCH has not supplied one. */
+  date: z.iso.date().nullable(),
+  image: imageIdSchema,
+  status: statusSchema,
+});
+export type NewsPost = z.infer<typeof newsPostSchema>;
+export const newsPostsSchema = z.array(newsPostSchema).superRefine((posts, ctx) => {
+  const seen = new Set<string>();
+  for (const p of posts) {
+    if (seen.has(p.id)) ctx.addIssue({ code: "custom", message: `duplicate news id "${p.id}"` });
+    seen.add(p.id);
+  }
+});
+
+export const linkSchema = z.object({ label: z.string().min(1), href: z.string().startsWith("/") });
+
+export const ctaSchema = z.object({
+  heading: z.string().min(1),
+  text: z.string().min(1),
+  primary: linkSchema,
+  secondary: linkSchema,
+});
+export type Cta = z.infer<typeof ctaSchema>;
+
+const seoSchema = z.object({ title: z.string().min(1), description: z.string().min(1).max(170) });
+
+export const homePageSchema = z.object({
+  seo: seoSchema,
+  hero: z.object({
+    heading: z.string().min(1),
+    text: z.string().min(1),
+    image: imageIdSchema,
+    buttons: z.array(linkSchema).length(3),
+  }),
+  welcome: z.object({
+    headingLines: z.array(z.string().min(1)).min(1),
+    approach: z.string().min(1),
+    aboutLink: linkSchema,
+  }),
+  programs: z.object({ heading: z.string().min(1), link: linkSchema }),
+  news: z.object({ heading: z.string().min(1), link: linkSchema }),
+  cta: ctaSchema,
+});
+export type HomePage = z.infer<typeof homePageSchema>;
+
+export const pagesSchema = z.object({ home: homePageSchema });

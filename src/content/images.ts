@@ -35,6 +35,7 @@ import logo from "@/assets/logo/match-logo-transparent.webp";
  *         illustration (sample drawing: always shows the "Sample image" label),
  *         outline (headshot placeholder), map, logo.
  * status: approved | placeholder | sample. `npm run check:launch` lists anything not approved.
+ * focus:  default crop point, taken from the mock-up.
  * alt:    "" only for images that are decorative or explained by visible text.
  *
  * Rules: never alter people in photos; never present an illustration as real MATCH work.
@@ -45,18 +46,20 @@ export type ImageEntry = {
   alt: string;
   kind: ImageKind;
   status: "approved" | "placeholder" | "sample";
+  /** Default crop point (CSS object-position) when the image is cropped. */
+  focus?: string;
 };
 
 export const images = {
-  "community-snack-sharing": { src: communitySnackSharing, alt: "A smiling woman hands out bags of snacks to a large group of children outdoors", kind: "photo", status: "approved" },
-  "independence-day-program": { src: independenceDayProgram, alt: "A woman with a microphone speaks to seated children and parents at an Independence Day program", kind: "photo", status: "approved" },
-  "health-supplies-group": { src: healthSuppliesGroup, alt: "Adults and children standing around a table of health supplies in a village", kind: "photo", status: "approved" },
+  "community-snack-sharing": { focus: "50% 40%", src: communitySnackSharing, alt: "A smiling woman hands out bags of snacks to a large group of children outdoors", kind: "photo", status: "approved" },
+  "independence-day-program": { focus: "50% 14%", src: independenceDayProgram, alt: "A woman with a microphone speaks to seated children and parents at an Independence Day program", kind: "photo", status: "approved" },
+  "health-supplies-group": { focus: "60% 50%", src: healthSuppliesGroup, alt: "Adults and children standing around a table of health supplies in a village", kind: "photo", status: "approved" },
   "health-supplies-group-close": { src: healthSuppliesGroupClose, alt: "A woman in a yellow vest with community members beside a table of health supplies", kind: "photo", status: "approved" },
-  "health-supplies-table": { src: healthSuppliesTable, alt: "Boxes, tubes and bottles of health supplies on a blue wooden table", kind: "photo", status: "approved" },
-  "village-meeting-megaphone": { src: villageMeetingMegaphone, alt: "A woman with a megaphone speaks to women seated along both sides of a village path", kind: "photo", status: "approved" },
-  "village-meeting-megaphone-close": { src: villageMeetingMegaphoneClose, alt: "A woman with a megaphone speaks to women seated along a village path", kind: "photo", status: "approved" },
-  "two-women-village": { src: twoWomenVillage, alt: "Two women stand side by side in a village, with a child nearby", kind: "photo", status: "approved" },
-  "archive-group-photo": { src: archiveGroupPhoto, alt: "An older printed photo of women and children standing together outdoors", kind: "photo", status: "approved" },
+  "health-supplies-table": { focus: "60% 50%", src: healthSuppliesTable, alt: "Boxes, tubes and bottles of health supplies on a blue wooden table", kind: "photo", status: "approved" },
+  "village-meeting-megaphone": { focus: "50% 20%", src: villageMeetingMegaphone, alt: "A woman with a megaphone speaks to women seated along both sides of a village path", kind: "photo", status: "approved" },
+  "village-meeting-megaphone-close": { focus: "50% 30%", src: villageMeetingMegaphoneClose, alt: "A woman with a megaphone speaks to women seated along a village path", kind: "photo", status: "approved" },
+  "two-women-village": { focus: "50% 25%", src: twoWomenVillage, alt: "Two women stand side by side in a village, with a child nearby", kind: "photo", status: "approved" },
+  "archive-group-photo": { focus: "50% 28%", src: archiveGroupPhoto, alt: "An older printed photo of women and children standing together outdoors", kind: "photo", status: "approved" },
   "sample-announcement": { src: sampleAnnouncement, alt: "Sample illustration: a community worker speaking through a megaphone", kind: "illustration", status: "sample" },
   "sample-classroom": { src: sampleClassroom, alt: "Sample illustration: a teacher and three pupils in a classroom", kind: "illustration", status: "sample" },
   "sample-drawing-together": { src: sampleDrawingTogether, alt: "Sample illustration: children drawing at a table with a caring adult", kind: "illustration", status: "sample" },

@@ -9,7 +9,18 @@
 import { z } from "zod";
 import settingsData from "@content/settings.json";
 import programsData from "@content/programs.json";
-import { programsSchema, siteSettingsSchema, type Program, type SiteSettings } from "./schemas";
+import newsData from "@content/news.json";
+import pagesData from "@content/pages.json";
+import {
+  newsPostsSchema,
+  pagesSchema,
+  programsSchema,
+  siteSettingsSchema,
+  type HomePage,
+  type NewsPost,
+  type Program,
+  type SiteSettings,
+} from "./schemas";
 
 function parse<T extends z.ZodType>(schema: T, data: unknown, file: string): z.infer<T> {
   const result = schema.safeParse(data);
@@ -21,6 +32,12 @@ function parse<T extends z.ZodType>(schema: T, data: unknown, file: string): z.i
 
 const settings = parse(siteSettingsSchema, settingsData, "settings.json");
 const programs = parse(programsSchema, programsData, "programs.json");
+const news = parse(newsPostsSchema, newsData, "news.json");
+const pages = parse(pagesSchema, pagesData, "pages.json");
+
+export function getHomePage(): HomePage {
+  return pages.home;
+}
 
 export function getSiteSettings(): SiteSettings {
   return settings;
@@ -34,4 +51,18 @@ export function getProgram(slug: string): Program | undefined {
   return programs.find((p) => p.slug === slug);
 }
 
-export type { Program, SiteSettings };
+/**
+ * News posts, newest first. Posts with a date come first (newest to oldest);
+ * posts still waiting for a date keep their order in content/news.json.
+ */
+export function getNewsPosts(): NewsPost[] {
+  const dated = news.filter((p) => p.date).sort((a, b) => (b.date! > a.date! ? 1 : b.date! < a.date! ? -1 : 0));
+  const undated = news.filter((p) => !p.date);
+  return [...dated, ...undated];
+}
+
+export function getLatestNews(count = 3): NewsPost[] {
+  return getNewsPosts().slice(0, count);
+}
+
+export type { HomePage, NewsPost, Program, SiteSettings };

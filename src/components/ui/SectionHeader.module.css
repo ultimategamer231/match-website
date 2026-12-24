@@ -1,0 +1,30 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px 48px;
+}
+
+.title {
+  font-size: var(--text-h2);
+  line-height: 1.1;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  font-size: 18px;
+  font-weight: 700;
+  text-underline-offset: 5px;
+}
+
+.blue {
+  color: var(--color-blue);
+}
+
+.navy,
+.navy:hover {
+  color: var(--color-navy);
+}

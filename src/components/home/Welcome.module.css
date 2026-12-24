@@ -1,0 +1,63 @@
+.section {
+  padding: 112px 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+  gap: 48px 80px;
+  align-items: start;
+}
+
+.heading {
+  font-size: var(--text-h2-welcome);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--color-blue);
+}
+
+.line {
+  display: block;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.approach,
+.mission p {
+  font-size: 20px;
+}
+
+.mission {
+  padding: 32px 34px;
+  border-radius: var(--radius-card);
+  background: var(--color-tint-green);
+}
+
+.missionHeading {
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: var(--color-green-dark);
+}
+
+.more {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-min);
+  font-size: 18px;
+  font-weight: 700;
+  text-underline-offset: 5px;
+}
+
+@media (max-width: 820px) {
+  .section {
+    padding: var(--section-padding) 0;
+  }
+  .mission {
+    padding: 26px 24px;
+  }
+}

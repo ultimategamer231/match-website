@@ -11,13 +11,14 @@ export function SiteHeader() {
   return (
     <header className={styles.header}>
       <div className={styles.inner}>
-        <Link href="/" className={styles.brand} aria-label={`${settings.name}, home`}>
-          {/* The link's label names the organization, so the logo itself is decorative here. */}
-          <Image src={logo.src} alt="" width={78} height={88} className={styles.logo} priority />
+        <Link href="/" className={styles.brand}>
+          {/* The visible name labels the link (WCAG 2.5.3), so the logo itself is decorative here. */}
+          <Image src={logo.src} alt="" width={78} height={88} className={styles.logo} loading="eager" />
           <span className={styles.wordmark}>
             <span className={styles.short}>{settings.shortName}</span>
             <span className={styles.tagline}>{settings.tagline}</span>
           </span>
+          <span className="visually-hidden">, home page</span>
         </Link>
         <MainNav items={settings.mainNav} />
       </div>

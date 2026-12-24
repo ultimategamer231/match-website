@@ -1,0 +1,65 @@
+[
+  {
+    "id": "newest-post",
+    "title": "[Headline of the newest post]",
+    "excerpt": "[Short excerpt from the post, two lines at most.]",
+    "category": "Health & Hygiene",
+    "date": null,
+    "image": "health-supplies-group",
+    "status": "placeholder"
+  },
+  {
+    "id": "second-post",
+    "title": "[Headline of the second post]",
+    "excerpt": "[Short excerpt from the post, two lines at most.]",
+    "category": "Community Engagement",
+    "date": null,
+    "image": "village-meeting-megaphone",
+    "status": "placeholder"
+  },
+  {
+    "id": "third-post",
+    "title": "[Headline of the third post]",
+    "excerpt": "[Short excerpt from the post, two lines at most.]",
+    "category": "Organizational News",
+    "date": null,
+    "image": "independence-day-program",
+    "status": "placeholder"
+  },
+  {
+    "id": "education-post",
+    "title": "[Post headline]",
+    "excerpt": "[Short excerpt from the post, two lines at most.]",
+    "category": "Education",
+    "date": null,
+    "image": "sample-reading-under-tree",
+    "status": "placeholder"
+  },
+  {
+    "id": "child-development-post",
+    "title": "[Post headline]",
+    "excerpt": "[Short excerpt from the post, two lines at most.]",
+    "category": "Child Development",
+    "date": null,
+    "image": "community-snack-sharing",
+    "status": "placeholder"
+  },
+  {
+    "id": "training-post",
+    "title": "[Post headline]",
+    "excerpt": "[Short excerpt from the post, two lines at most.]",
+    "category": "Training & Workshops",
+    "date": null,
+    "image": "sample-workshop",
+    "status": "placeholder"
+  },
+  {
+    "id": "announcement-post",
+    "title": "[Post headline]",
+    "excerpt": "[Short excerpt from the post, two lines at most.]",
+    "category": "Announcements",
+    "date": null,
+    "image": "sample-announcement",
+    "status": "placeholder"
+  }
+]

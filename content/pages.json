@@ -1,0 +1,31 @@
+{
+  "home": {
+    "seo": {
+      "title": "Every Child Deserves Hope, Dignity and a Brighter Future",
+      "description": "Make the Children Happy (MATCH) Inc. promotes the well-being, rights, dignity and development of vulnerable and less fortunate children in Liberia."
+    },
+    "hero": {
+      "heading": "Every Child Deserves Hope, Dignity and a Brighter Future.",
+      "text": "Make the Children Happy (MATCH) Inc. is committed to promoting the well-being, rights, dignity, and development of vulnerable and less fortunate children in Liberia. Through holistic care, community participation, health promotion, education awareness, psychosocial support, and livelihood development, we work toward a future where every child has the opportunity to grow, learn, and thrive.",
+      "image": "community-snack-sharing",
+      "buttons": [
+        { "label": "Discover Our Work", "href": "/programs" },
+        { "label": "Support Our Mission", "href": "/get-involved#support" },
+        { "label": "Partner With Us", "href": "/get-involved#partner" }
+      ]
+    },
+    "welcome": {
+      "headingLines": ["Building Hope.", "Restoring Dignity.", "Transforming Lives."],
+      "approach": "MATCH takes a holistic and participatory approach. We respond to children's health, psychosocial and developmental needs together, and we work with the parents and community-based organizations around them.",
+      "aboutLink": { "label": "Read about who we are", "href": "/about-us" }
+    },
+    "programs": { "heading": "Our five program areas", "link": { "label": "See all programs", "href": "/programs" } },
+    "news": { "heading": "Latest news and stories", "link": { "label": "See all news", "href": "/news" } },
+    "cta": {
+      "heading": "Together, We Can Make a Difference.",
+      "text": "Volunteer your time, partner with us, or talk to us about supporting our mission.",
+      "primary": { "label": "Get involved", "href": "/get-involved" },
+      "secondary": { "label": "Contact us", "href": "/contact-us" }
+    }
+  }
+}
