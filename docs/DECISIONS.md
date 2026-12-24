@@ -70,3 +70,30 @@ Follow-ups raised:
 | R2-11 | Languages | English only. Text kept in content files so a language can be added later. | Confirmed |
 | R2-12 | Reference websites | None; follow the mock-up. | Confirmed |
 | R2-13 | Budget for running costs | As close to free as possible. Every cost listed before any spending. | Confirmed |
+
+### Round 3: content still missing (2026-12-24)
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| R3-14 | Office address, telephone, email, social links | None supplied. Use marked placeholders (`[Office address]` etc.), as in the mock-up. | Confirmed |
+| R3-15/16 | History, year, registration, core values | None supplied; marked placeholders. | Confirmed |
+| R3-17 | Leadership and board | None supplied; "Photo to come" outlines and `[Full name]` / `[Role or title]` placeholders. | Confirmed |
+| R3-18/19 | Verified results, project summaries | **Realistic sample figures and projects** on Our Impact. The brief (section 4.4) forbids sample beneficiary figures; the owner confirmed MATCH agrees, on these conditions: every card labelled "Sample data, not real MATCH results"; content status `sample`; demo (protected preview) only; `check:launch` fails until real, sourced figures replace them. Sample data must not appear in page metadata, social images or structured data. | Confirmed by owner, conflicts with brief 4.4 (owner's answer wins) |
+| R3-20 | News for launch, and the article page | **No article pages in this version** (`/news/[slug]` moves to a later version). News cards show image, category, date, headline and excerpt. "Read more" on Home cards links to `/news`; cards on the News page have no link. | Confirmed |
+| R3-21 | Counties / communities | None supplied; map without markers, "Communities to be confirmed". | Confirmed |
+| R3-22 | Partners | None supplied; no partner names or logos. | Confirmed |
+| R3-23 | Unapproved mock-up wording (build prompt section 10) | Owner says it may be used **as approved**. Content status `approved`. | Confirmed by owner |
+| R3-24 | Official mission, vision, goal | Owner says **MATCH has approved light edits**. The site uses the edited wording below as official; the original supplied text is kept in the content file for the record. Motto unchanged. | Confirmed by owner |
+
+Official wording from 2026-12-24 (approved by MATCH according to the owner):
+
+- **Mission:** MATCH seeks to promote a solid and versatile foundation for less fortunate children and to restore Hope, Rights and Dignity through a holistic, caring support system and participatory child development programs.
+- **Vision:** MATCH will serve as the bedrock for transforming less fortunate children into functional and useful young people and adults in society.
+- **Goal:** MATCH's goal is to respond to the health, psychosocial and developmental needs of vulnerable children, and to strengthen parents and community-based organizations to respond to those needs.
+- **Motto (unchanged):** Making the Difference through Action
+
+Original supplied wording (brief section 2), kept for reference:
+
+- Mission: MATCH seeks to promote solid and versatile foundation for less fortunate children and restore Hope, Rights and Dignity through a holistic caring support system and participatory children development programs.
+- Vision: MATCH will serve as bedrock for the transformation of less fortunate children into functional and useful youth/Adult in society.
+- Goal: MATCH Goal is to respond to the health, psychosocial and developmental needs of vulnerable children and strengthen parents/Community Based Organizations to respond to the needs of vulnerable children.
