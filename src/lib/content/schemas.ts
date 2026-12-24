@@ -196,7 +196,52 @@ export type ProgramPage = z.infer<typeof programPageSchema>;
 const simplePageSchema = z.object({ seo: seoSchema, banner: bannerSchema, cta: ctaSchema.optional() });
 export type SimplePage = z.infer<typeof simplePageSchema>;
 
+const thanksSchema = z.object({ delivered: z.string().min(1), notDelivered: z.string().min(1) });
+
+export const formTextSchema = z.object({
+  notDeliveredNotice: z.string().min(1),
+  thankYouHeading: z.string().min(1),
+  errorHeading: z.string().min(1),
+  failed: z.string().min(1),
+  tooFast: z.string().min(1),
+  rateLimited: z.string().min(1),
+  sendAnother: z.string().min(1),
+  sending: z.string().min(1),
+  thanks: z.object({ contact: thanksSchema, volunteer: thanksSchema, partner: thanksSchema }),
+});
+export type FormTextContent = z.infer<typeof formTextSchema>;
+
+export const getInvolvedPageSchema = z.object({
+  seo: seoSchema,
+  banner: bannerSchema,
+  volunteer: z.object({ heading: z.string().min(1), lead: z.string().min(1), text: z.string().min(1) }),
+  partner: z.object({ heading: z.string().min(1), lead: z.string().min(1), image: imageIdSchema }),
+  support: z.object({
+    heading: z.string().min(1),
+    lead: z.string().min(1),
+    ways: z.array(z.object({ title: z.string().min(1), text: z.string().min(1) })).min(1),
+    link: linkSchema,
+  }),
+});
+export type GetInvolvedPage = z.infer<typeof getInvolvedPageSchema>;
+
+export const contactPageSchema = z.object({
+  seo: seoSchema,
+  banner: bannerSchema,
+  privacyNotice: z.object({ heading: z.string().min(1), text: z.string().min(1) }),
+  reach: z.object({
+    heading: z.string().min(1),
+    labels: z.object({ address: z.string(), telephone: z.string(), email: z.string(), social: z.string() }),
+    map: imageIdSchema,
+    mapLabel: z.string().min(1),
+  }),
+});
+export type ContactPage = z.infer<typeof contactPageSchema>;
+
 export const pagesSchema = z.object({
+  forms: formTextSchema,
+  getInvolved: getInvolvedPageSchema,
+  contact: contactPageSchema,
   news: simplePageSchema.extend({ cta: ctaSchema, emptyMessage: z.string().min(1) }),
   gallery: simplePageSchema.extend({ emptyMessage: z.string().min(1) }),
   impact: simplePageSchema.extend({

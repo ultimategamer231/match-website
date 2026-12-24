@@ -11,5 +11,7 @@ export const pages = [
   "/news",
   "/gallery",
   "/our-impact",
+  "/get-involved",
+  "/contact-us",
 ];
 export const widths = [1440, 1024, 768, 390];

@@ -51,6 +51,18 @@ const team = parse(teamSchema, teamData, "team.json");
 const gallery = parse(galleryItemsSchema, galleryData, "gallery.json");
 const impact = parse(impactSchema, impactData, "impact.json");
 
+export function getFormText() {
+  return pages.forms;
+}
+
+export function getGetInvolvedPage() {
+  return pages.getInvolved;
+}
+
+export function getContactPage() {
+  return pages.contact;
+}
+
 export function getNewsPage() {
   return pages.news;
 }

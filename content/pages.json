@@ -218,5 +218,98 @@
         "href": "/contact-us"
       }
     }
+  },
+  "forms": {
+    "notDeliveredNotice": "this website is a preview. Messages are checked but not delivered to MATCH yet.",
+    "thankYouHeading": "Thank you",
+    "errorHeading": "There is a problem",
+    "failed": "Sorry, your message could not be sent. Nothing was lost: what you typed is still here. Please try again later.",
+    "tooFast": "That was very quick. Please check your answers and press the button again.",
+    "rateLimited": "You have sent several messages in a short time. Please wait a few minutes and try again.",
+    "sendAnother": "Send another",
+    "sending": "Sending…",
+    "thanks": {
+      "contact": {
+        "delivered": "Your message has been sent. MATCH will reply by email.",
+        "notDelivered": "Your message was received by this preview website, but it has not been sent to MATCH, because this preview does not deliver messages yet."
+      },
+      "volunteer": {
+        "delivered": "Your volunteer form has been sent. MATCH will be in touch.",
+        "notDelivered": "Your message was received by this preview website, but it has not been sent to MATCH, because this preview does not deliver messages yet."
+      },
+      "partner": {
+        "delivered": "Your partner inquiry has been sent. MATCH will be in touch.",
+        "notDelivered": "Your message was received by this preview website, but it has not been sent to MATCH, because this preview does not deliver messages yet."
+      }
+    }
+  },
+  "getInvolved": {
+    "seo": {
+      "title": "Get Involved",
+      "description": "Volunteer with MATCH, partner with us, or contact us about supporting our work with children in Liberia."
+    },
+    "banner": {
+      "title": "Get Involved",
+      "intro": "There are three ways to help: volunteer, bring your organization in as a partner, or support our mission.",
+      "image": "village-meeting-megaphone-close",
+      "imageFocus": "50% 30%"
+    },
+    "volunteer": {
+      "heading": "Volunteer",
+      "lead": "Share your time and skills with one of our five program areas. Tell us what interests you and what you can offer.",
+      "text": "Fill in the form and MATCH will contact you about next steps."
+    },
+    "partner": {
+      "heading": "Partner With Us",
+      "lead": "We invite NGOs, civil society organizations, community groups, institutions and development organizations to talk to us about working together.",
+      "image": "sample-partners"
+    },
+    "support": {
+      "heading": "Support Our Mission",
+      "lead": "Individuals and organizations can contact MATCH to talk about assistance of any kind.",
+      "ways": [
+        {
+          "title": "Financial",
+          "text": "Talk to us first and we will explain how support can be given."
+        },
+        {
+          "title": "Material",
+          "text": "Tell us what you would like to offer and where it is."
+        },
+        {
+          "title": "Technical",
+          "text": "Offer professional skills, training or advice to a program."
+        }
+      ],
+      "link": {
+        "label": "Contact us about support",
+        "href": "/contact-us"
+      }
+    }
+  },
+  "contact": {
+    "seo": {
+      "title": "Contact Us",
+      "description": "Contact Make the Children Happy (MATCH) Inc. with questions, partnership ideas or offers of support."
+    },
+    "banner": {
+      "title": "Contact Us",
+      "intro": "Questions, partnership ideas or offers of support: send us a message."
+    },
+    "privacyNotice": {
+      "heading": "Privacy notice.",
+      "text": "We use what you enter here only to answer your message. Please do not include a child's name, health information or personal story."
+    },
+    "reach": {
+      "heading": "Reach MATCH",
+      "labels": {
+        "address": "Office address",
+        "telephone": "Telephone",
+        "email": "Email",
+        "social": "Social media"
+      },
+      "map": "map-liberia-wide",
+      "mapLabel": "Office location to be confirmed"
+    }
   }
 }

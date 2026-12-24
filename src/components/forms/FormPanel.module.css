@@ -1,0 +1,5 @@
+.panel {
+  padding: clamp(24px, 3.4vw, 48px);
+  border-radius: var(--radius-card-large);
+  background: var(--color-tint-blue);
+}
