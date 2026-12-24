@@ -120,3 +120,17 @@ Original supplied wording (brief section 2), kept for reference:
 | R5-35 | Volunteer Phone required? | Required, as in the mock-up. | Confirmed |
 | R5-36 | Automatic confirmation email | No; page message only. | Confirmed |
 | R5-extra | Contact form privacy tick box | Keep it required, as in the mock-up. | Confirmed |
+
+### Round 6: Vercel, domain and accounts (2026-12-24)
+
+Checked 2026-12-24: Vercel Terms of Service section 4 says "You shall only use the Services under a Hobby plan for your personal or non-commercial use." "Commercial" isn't defined and non-profits aren't mentioned. On Hobby: Vercel Authentication covers preview and production (viewers need a Vercel login, and Hobby allows only one outside user); Shareable Links are available; Password Protection is unavailable (Pro: $20 a month per project). Pro costs $20 per developer seat per month. No non-profit programme found.
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| R6-37 | Vercel account and plan | The owner's existing Hobby account. Before public launch, MATCH decides between Pro and confirming with Vercel that Hobby use is allowed. | Confirmed |
+| R6-38 | GitHub repository | `ultimategamer231/match-website`; owner will make it private (see A-12). | Confirmed |
+| R6-39 | Who views; protection | The owner and a few people at MATCH. **No password or login: the demo is open to anyone with the link**, shared internally. Still kept out of search engines (`SITE_MODE=preview`: `noindex` meta tag and `X-Robots-Tag` header on every response, `robots.txt` disallowing all). Departs from build prompt section 13 ("Protect the preview"); the owner's answer wins. | Confirmed by owner |
+| R6-39b | Consequence for Our Impact | Because the demo is open, **R3-18/19 changes**: Our Impact uses plainly fake values ("000", "Example project title", "Example period") with a "Sample data" label, not realistic figures. Status `sample`; `check:launch` fails until replaced. | Confirmed (supersedes R3-18/19) |
+| R6-40 | Domain | MATCH has no domain yet; the demo uses the free `.vercel.app` address. | Confirmed |
+| R6-41 | Analytics | None until MATCH approves an account and privacy approach. | Confirmed |
+| R6-region | Function region | Only form submissions run as server code. Use a European region (London or Paris) because routes from Liberia generally go through Europe. Mostly static pages, served from Vercel's network. | Assumption |
