@@ -156,5 +156,67 @@
         "href": "/contact-us"
       }
     }
+  },
+  "news": {
+    "seo": {
+      "title": "News & Stories",
+      "description": "Updates from Make the Children Happy (MATCH) Inc., our programs and the communities we work with in Liberia."
+    },
+    "banner": {
+      "title": "News & Stories",
+      "intro": "Updates from MATCH, our programs and the communities we work with."
+    },
+    "emptyMessage": "There are no stories in this category yet.",
+    "cta": {
+      "heading": "Have a question about our work?",
+      "text": "Send us a message and a member of MATCH will reply.",
+      "primary": {
+        "label": "Contact us",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Get involved",
+        "href": "/get-involved"
+      }
+    }
+  },
+  "gallery": {
+    "seo": {
+      "title": "Gallery",
+      "description": "Photos from MATCH's programs and activities in Liberia, shared with consent."
+    },
+    "banner": {
+      "title": "Gallery",
+      "intro": "Photos and videos from our programs, shared with consent."
+    },
+    "emptyMessage": "There are no photos in this category yet."
+  },
+  "impact": {
+    "seo": {
+      "title": "Our Impact",
+      "description": "How MATCH reports its work in Liberia: results with their reporting period and source, project summaries, where we work and reports."
+    },
+    "banner": {
+      "title": "Our Impact",
+      "intro": "Results from our work, each shown with its reporting period and source."
+    },
+    "headings": {
+      "results": "Verified results",
+      "projects": "Project summaries",
+      "coverage": "Where we work",
+      "reports": "Reports"
+    },
+    "cta": {
+      "heading": "Help us do more",
+      "text": "Partner with MATCH, or talk to us about supporting our mission.",
+      "primary": {
+        "label": "Get involved",
+        "href": "/get-involved"
+      },
+      "secondary": {
+        "label": "Contact us",
+        "href": "/contact-us"
+      }
+    }
   }
 }

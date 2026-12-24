@@ -8,5 +8,8 @@ export const pages = [
   "/programs/trauma-healing",
   "/programs/psychosocial-counseling",
   "/programs/livelihood-skills",
+  "/news",
+  "/gallery",
+  "/our-impact",
 ];
 export const widths = [1440, 1024, 768, 390];

@@ -1,0 +1,81 @@
+{
+  "sampleNote": "The figures and projects below are sample data that show how this page will look. They are not MATCH results. Real figures will appear here once MATCH supplies them, each with its reporting period and source.",
+  "results": [
+    {
+      "figure": "000",
+      "measure": "Example measure",
+      "period": "Example period",
+      "source": "Example source",
+      "status": "sample"
+    },
+    {
+      "figure": "000",
+      "measure": "Example measure",
+      "period": "Example period",
+      "source": "Example source",
+      "status": "sample"
+    },
+    {
+      "figure": "000",
+      "measure": "Example measure",
+      "period": "Example period",
+      "source": "Example source",
+      "status": "sample"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Example project title",
+      "program": "Example program area",
+      "location": "Example location (county level at most)",
+      "dates": "Example start and end dates",
+      "objective": "Example objective",
+      "activities": "Example activities",
+      "results": "Example results (verified results only)",
+      "image": "health-supplies-group",
+      "imageFocus": "50% 45%",
+      "status": "sample"
+    },
+    {
+      "title": "Example project title",
+      "program": "Example program area",
+      "location": "Example location (county level at most)",
+      "dates": "Example start and end dates",
+      "objective": "Example objective",
+      "activities": "Example activities",
+      "results": "Example results (verified results only)",
+      "image": "independence-day-program",
+      "imageFocus": "50% 14%",
+      "status": "sample"
+    }
+  ],
+  "coverage": {
+    "text": "MATCH works in Liberia.",
+    "communities": {
+      "value": "[Counties and communities reached, once confirmed by MATCH]",
+      "status": "placeholder"
+    },
+    "map": "map-liberia",
+    "mapLabel": "Communities to be confirmed"
+  },
+  "reports": [
+    {
+      "title": "[Report title]",
+      "period": "[Reporting period]",
+      "fileInfo": "[file type and size]",
+      "status": "placeholder"
+    },
+    {
+      "title": "[Report title]",
+      "period": "[Reporting period]",
+      "fileInfo": "[file type and size]",
+      "status": "placeholder"
+    },
+    {
+      "title": "[Report title]",
+      "period": "[Reporting period]",
+      "fileInfo": "[file type and size]",
+      "status": "placeholder"
+    }
+  ]
+}

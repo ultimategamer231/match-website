@@ -193,7 +193,16 @@ export const programPageSchema = z.object({
 });
 export type ProgramPage = z.infer<typeof programPageSchema>;
 
+const simplePageSchema = z.object({ seo: seoSchema, banner: bannerSchema, cta: ctaSchema.optional() });
+export type SimplePage = z.infer<typeof simplePageSchema>;
+
 export const pagesSchema = z.object({
+  news: simplePageSchema.extend({ cta: ctaSchema, emptyMessage: z.string().min(1) }),
+  gallery: simplePageSchema.extend({ emptyMessage: z.string().min(1) }),
+  impact: simplePageSchema.extend({
+    cta: ctaSchema,
+    headings: z.object({ results: z.string(), projects: z.string(), coverage: z.string(), reports: z.string() }),
+  }),
   home: homePageSchema,
   about: aboutPageSchema,
   programs: programsPageSchema,
@@ -210,3 +219,58 @@ export const teamMemberSchema = z.object({
 });
 export type TeamMember = z.infer<typeof teamMemberSchema>;
 export const teamSchema = z.array(teamMemberSchema);
+
+export const galleryItemSchema = z.object({
+  id: slug,
+  image: imageIdSchema,
+  category: galleryCategorySchema,
+  caption: fieldSchema,
+  /** ISO date, or null while MATCH has not supplied one. */
+  date: z.iso.date().nullable(),
+  /** Takes two columns on wide screens. */
+  wide: z.boolean().default(false),
+  focus: z.string().optional(),
+  status: statusSchema,
+});
+export type GalleryItem = z.infer<typeof galleryItemSchema>;
+export const galleryItemsSchema = z.array(galleryItemSchema);
+
+export const impactResultSchema = z.object({
+  figure: z.string().min(1),
+  measure: z.string().min(1),
+  /** Every published number needs a reporting period and a source (brief 4.4). */
+  period: z.string().min(1),
+  source: z.string().min(1),
+  status: statusSchema,
+});
+
+export const projectSchema = z.object({
+  title: z.string().min(1),
+  program: z.string().min(1),
+  location: z.string().min(1),
+  dates: z.string().min(1),
+  objective: z.string().min(1),
+  activities: z.string().min(1),
+  results: z.string().min(1),
+  image: imageIdSchema,
+  imageFocus: z.string().optional(),
+  status: statusSchema,
+});
+
+export const reportSchema = z.object({
+  title: z.string().min(1),
+  period: z.string().min(1),
+  fileInfo: z.string().min(1),
+  /** Path to the file once supplied, e.g. /reports/annual-2026.pdf */
+  href: z.string().startsWith("/").optional(),
+  status: statusSchema,
+});
+
+export const impactSchema = z.object({
+  sampleNote: z.string().min(1),
+  results: z.array(impactResultSchema),
+  projects: z.array(projectSchema),
+  coverage: z.object({ text: z.string().min(1), communities: fieldSchema, map: imageIdSchema, mapLabel: z.string().min(1) }),
+  reports: z.array(reportSchema),
+});
+export type Impact = z.infer<typeof impactSchema>;

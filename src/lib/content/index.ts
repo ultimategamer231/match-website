@@ -12,12 +12,18 @@ import programsData from "@content/programs.json";
 import newsData from "@content/news.json";
 import pagesData from "@content/pages.json";
 import teamData from "@content/team.json";
+import galleryData from "@content/gallery.json";
+import impactData from "@content/impact.json";
 import {
   newsPostsSchema,
   pagesSchema,
   programsSchema,
   siteSettingsSchema,
   teamSchema,
+  galleryItemsSchema,
+  impactSchema,
+  type GalleryItem,
+  type Impact,
   type AboutPage,
   type HomePage,
   type NewsPost,
@@ -42,6 +48,28 @@ const news = parse(newsPostsSchema, newsData, "news.json");
 const pages = parse(pagesSchema, pagesData, "pages.json");
 
 const team = parse(teamSchema, teamData, "team.json");
+const gallery = parse(galleryItemsSchema, galleryData, "gallery.json");
+const impact = parse(impactSchema, impactData, "impact.json");
+
+export function getNewsPage() {
+  return pages.news;
+}
+
+export function getGalleryPage() {
+  return pages.gallery;
+}
+
+export function getImpactPage() {
+  return pages.impact;
+}
+
+export function getGalleryItems(): GalleryItem[] {
+  return gallery;
+}
+
+export function getImpact(): Impact {
+  return impact;
+}
 
 export function getHomePage(): HomePage {
   return pages.home;
@@ -96,4 +124,4 @@ export function getNewsByCategory(category: NewsPost["category"], count = 3): Ne
     .slice(0, count);
 }
 
-export type { AboutPage, HomePage, NewsPost, Program, ProgramPage, ProgramsPage, SiteSettings, TeamMember };
+export type { GalleryItem, Impact, AboutPage, HomePage, NewsPost, Program, ProgramPage, ProgramsPage, SiteSettings, TeamMember };

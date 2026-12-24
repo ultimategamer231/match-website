@@ -1,0 +1,10 @@
+/* Shared by the News and Gallery pages. */
+.listing {
+  padding: 64px 0 104px;
+}
+
+@media (max-width: 820px) {
+  .listing {
+    padding: var(--section-padding) 0;
+  }
+}

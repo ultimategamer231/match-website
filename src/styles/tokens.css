@@ -30,6 +30,7 @@
   --color-footer-rule: #3a5488;
   --color-footer-muted: #d5def0;
   --color-border: #c9d6ec;
+  --color-green-ink: #033d20;
 
   /* Type */
   --font-body: var(--font-atkinson), Verdana, sans-serif;

@@ -22,7 +22,7 @@ export function NewsCard({ post, headingLevel: H = "h3", readMoreHref, featured,
       <ContentImage
         id={post.image}
         sizes={featured ? "(max-width: 820px) 100vw, 640px" : "(max-width: 820px) 100vw, 420px"}
-        className={styles.image}
+        className={`${styles.image} ${featured ? styles.featuredImage : ""}`}
         position={imagePosition}
       />
       <div className={styles.body}>

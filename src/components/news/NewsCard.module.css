@@ -36,6 +36,44 @@
   text-underline-offset: 5px;
 }
 
+/* Featured (newest) story: full width, image beside the text. */
+.featured {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px 56px;
+}
+
+.featured > * {
+  flex: 1 1 340px;
+  min-width: 0;
+}
+
+.featuredImage {
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-card-large);
+}
+
+.featured .body {
+  gap: 14px;
+}
+
+.featured .meta {
+  margin-top: 0;
+}
+
 .featured .title {
-  font-size: 34px;
+  font-size: 42px;
+  line-height: 1.12;
+}
+
+.featured .body > p:not(.meta) {
+  font-size: 20px;
+}
+
+@media (max-width: 820px) {
+  .featured .title {
+    font-size: var(--text-h2);
+  }
 }

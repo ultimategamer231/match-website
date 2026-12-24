@@ -1,0 +1,155 @@
+[
+  {
+    "id": "health-supplies-group",
+    "image": "health-supplies-group",
+    "category": "Health and Hygiene",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": true,
+    "focus": "50% 38%",
+    "status": "placeholder"
+  },
+  {
+    "id": "sample-classroom",
+    "image": "sample-classroom",
+    "category": "Education Awareness",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": false,
+    "status": "sample"
+  },
+  {
+    "id": "sample-drawing-together",
+    "image": "sample-drawing-together",
+    "category": "Trauma Healing and Social Services",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": false,
+    "status": "sample"
+  },
+  {
+    "id": "village-meeting-megaphone",
+    "image": "village-meeting-megaphone",
+    "category": "Community Engagement",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": true,
+    "focus": "50% 22%",
+    "status": "placeholder"
+  },
+  {
+    "id": "sample-one-to-one-talk",
+    "image": "sample-one-to-one-talk",
+    "category": "Psychosocial Support",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": false,
+    "status": "sample"
+  },
+  {
+    "id": "sample-sewing",
+    "image": "sample-sewing",
+    "category": "Livelihood and Skills Training",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": false,
+    "focus": "62% 50%",
+    "status": "sample"
+  },
+  {
+    "id": "independence-day-program",
+    "image": "independence-day-program",
+    "category": "Organizational Activities",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": false,
+    "focus": "28% 10%",
+    "status": "placeholder"
+  },
+  {
+    "id": "community-snack-sharing",
+    "image": "community-snack-sharing",
+    "category": "Organizational Activities",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": true,
+    "focus": "50% 42%",
+    "status": "placeholder"
+  },
+  {
+    "id": "two-women-village",
+    "image": "two-women-village",
+    "category": "Community Engagement",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": false,
+    "focus": "50% 25%",
+    "status": "placeholder"
+  },
+  {
+    "id": "health-supplies-table",
+    "image": "health-supplies-table",
+    "category": "Health and Hygiene",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": false,
+    "focus": "60% 50%",
+    "status": "placeholder"
+  },
+  {
+    "id": "archive-group-photo",
+    "image": "archive-group-photo",
+    "category": "Organizational Activities",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": true,
+    "focus": "50% 28%",
+    "status": "placeholder"
+  },
+  {
+    "id": "sample-vegetable-garden",
+    "image": "sample-vegetable-garden",
+    "category": "Livelihood and Skills Training",
+    "caption": {
+      "value": "[Caption, date]",
+      "status": "placeholder"
+    },
+    "date": null,
+    "wide": false,
+    "focus": "92% 50%",
+    "status": "sample"
+  }
+]
