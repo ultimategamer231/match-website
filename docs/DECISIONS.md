@@ -134,3 +134,22 @@ Checked 2026-12-24: Vercel Terms of Service section 4 says "You shall only use t
 | R6-40 | Domain | MATCH has no domain yet; the demo uses the free `.vercel.app` address. | Confirmed |
 | R6-41 | Analytics | None until MATCH approves an account and privacy approach. | Confirmed |
 | R6-region | Function region | Only form submissions run as server code. Use a European region (London or Paris) because routes from Liberia generally go through Europe. Mostly static pages, served from Vercel's network. | Assumption |
+
+### Round 7: design and behaviour (2026-12-24)
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| R7-42 | Mock-up approved? | Approved as is. Accessibility and spacing fixes only, each reported to the owner. | Confirmed |
+| R7-43 | Logo | Final. PNG/WebP only for now; vector (SVG/AI) listed as wanted from MATCH. | Confirmed |
+| R7-44 | Pages without design | Design "page not found" in the mock-up's style. No search. No article page (R3-20) and no policy pages (R4-30) in this version. | Confirmed |
+| R7-45 | Our Programs in the menu | Links straight to the overview page, as in the mock-up. | Confirmed |
+| R7-46 | Gallery enlarge / video | Clicking a gallery item opens a larger view with its caption (keyboard accessible, closes with Escape, focus returns). No video until MATCH supplies one; the mock-up's play button on a sample drawing is dropped. | Confirmed |
+| R7-47 | Visitor devices | Mid-range Android phones on mobile data; performance budget set for that. | Assumption |
+
+### Round 8: working together (2026-12-24)
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| R8-48 | Detail in updates | Plain and short. Technical detail goes in the docs. | Confirmed |
+| R8-49 | Check-ins | After the home page, after each page group, and at the final preview. | Confirmed |
+| R8-50 | Coding preferences | None; Claude decides (Next.js, TypeScript, CSS Modules). Nothing else to add. | Confirmed |
