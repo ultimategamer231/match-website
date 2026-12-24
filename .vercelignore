@@ -1,0 +1,15 @@
+# Files not uploaded to Vercel. (Vercel builds from source; photos in
+# src/assets/photos ARE uploaded, though they're not in Git while the repo is public.)
+node_modules
+.next
+brief
+mockup
+assets
+review
+docs
+tests
+test-results
+playwright-report
+CLAUDE-CODE-PROMPT.md
+.env
+.env*.local
