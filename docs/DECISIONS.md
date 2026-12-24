@@ -97,3 +97,26 @@ Original supplied wording (brief section 2), kept for reference:
 - Mission: MATCH seeks to promote solid and versatile foundation for less fortunate children and restore Hope, Rights and Dignity through a holistic caring support system and participatory children development programs.
 - Vision: MATCH will serve as bedrock for the transformation of less fortunate children into functional and useful youth/Adult in society.
 - Goal: MATCH Goal is to respond to the health, psychosocial and developmental needs of vulnerable children and strengthen parents/Community Based Organizations to respond to the needs of vulnerable children.
+
+### Round 4: photos and safeguarding (2026-12-24)
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| R4-25 | Written consent for photos | Owner confirms written consent for all 10 photos in `assets/photos/`, covering public website use and each identifiable child. Content status `approved`. | Confirmed by owner |
+| R4-26 | Voter-registration shirts (`village-meeting-megaphone*`, `two-women-village`) | Taken during MATCH's own work; use as in the mock-up. Captions and alt text stay neutral and never mention voting or elections. ID cards in `two-women-village` stay blurred. | Confirmed |
+| R4-27 | Captions, dates, locations | Not supplied. Show `[Caption, date]` placeholders plus a neutral description of what the photo shows. No guessed dates or places. `archive-group-photo` date and place stay unknown. | Confirmed |
+| R4-28 | Original of `community-snack-sharing` | Use the current 960 px copy for now (light sharpening and compression only, no change to people). Original listed in CONTENT-NEEDED. | Confirmed |
+| R4-29 | Sample illustrations | Use them, each with the "Sample image" label; `check:launch` lists every one. Headshot outlines keep "Photo to come". | Confirmed |
+| R4-30 | Safeguarding and privacy policies | None yet. Footer keeps "[Privacy Policy, awaiting approval]" and "[Child Safeguarding Policy, awaiting approval]" as non-links; no policy pages are built. | Confirmed |
+
+### Round 5: forms and email (2026-12-24)
+
+| # | Question | Answer | Status |
+|---|---|---|---|
+| R5-31 | Recipient address(es) | Not decided. Built so one address, or one per form, is set by environment variable later. | Confirmed |
+| R5-32 | Send email in this version? | **No.** Forms validate in the browser and on the server, run the spam checks and show the confirmation only when the server accepts the message. The page clearly says messages are not delivered yet. Sending switches on later through environment variables. | Confirmed |
+| R5-33 | Email-sending service | Not needed in this version; recommendation goes in the plan for later. | Assumption |
+| R5-34 | Store messages? | Email only, nothing stored. Revisit when sending is switched on. | Confirmed |
+| R5-35 | Volunteer Phone required? | Required, as in the mock-up. | Confirmed |
+| R5-36 | Automatic confirmation email | No; page message only. | Confirmed |
+| R5-extra | Contact form privacy tick box | Keep it required, as in the mock-up. | Confirmed |
