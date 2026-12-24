@@ -160,3 +160,11 @@ Checked 2026-12-24: Vercel Terms of Service section 4 says "You shall only use t
 |---|---|---|---|
 | C-1 | Plan (`docs/PLAN.md`) | Approved by owner | 2026-12-24 |
 | C-2 | Home page (milestone 2), reviewed from screenshots | Approved by owner. Hero keeps the mock-up's button order ("Discover Our Work" in gold). | 2026-12-24 |
+
+### Vercel set-up (2026-12-24)
+
+| # | Item | Outcome | Status |
+|---|---|---|---|
+| V-1 | Vercel project | Created on the owner's Hobby account at the owner's request: `match-website` (`prj_HgrYvGCGospKHMN4SgIDz8hW31fh`), Next.js, Node.js 22, functions in London (`lhr1`). Environment variables: `SITE_MODE=preview`, `FORM_DELIVERY=none`. **Not connected to GitHub**: the repository stays public (owner, 2026-12-24), so photos can't go through Git. | Done |
+| V-2 | Protection | Vercel Authentication limited to preview deployments; the production `.vercel.app` link is open, as the owner chose (R6-39). Search engines stay blocked by the site itself. | Done |
+| V-3 | First deployment | Waiting. It needs a way to upload the files with the photos: a Vercel token in the workspace settings, a sign-in approved by the owner, or the owner running the deploy from their own computer. The owner declined the token form on 2026-12-24. | Open |
