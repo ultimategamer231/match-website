@@ -21,3 +21,6 @@ next-env.d.ts
 /CLAUDE-CODE-PROMPT.md
 # Site images (photos of children) also stay out until the repository is private.
 /src/assets/photos/
+
+# Local review screenshots (contain photos)
+/review/
