@@ -1,6 +1,9 @@
 import { z } from "zod";
 import { imageIds } from "@/content/images";
 
+// No run-time code generation (blocked by the Content Security Policy).
+z.config({ jitless: true });
+
 /**
  * approved:    MATCH (or the owner on MATCH's behalf) has approved it.
  * placeholder: MATCH has not supplied it yet. Shown in a marked box.

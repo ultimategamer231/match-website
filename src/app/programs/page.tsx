@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { getPrograms, getProgramsPage } from "@/lib/content";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { ProgramRow } from "@/components/programs/ProgramRow";
@@ -8,10 +9,7 @@ import styles from "./page.module.css";
 
 const page = getProgramsPage();
 
-export const metadata: Metadata = {
-  title: page.seo.title,
-  description: page.seo.description,
-};
+export const metadata: Metadata = pageMetadata({ title: page.seo.title, description: page.seo.description, path: "/programs" });
 
 export default function ProgramsPage() {
   return (

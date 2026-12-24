@@ -5,6 +5,7 @@ import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SkipLink } from "@/components/layout/SkipLink";
 import { getSiteSettings } from "@/lib/content";
 import { isIndexable } from "@/lib/site-mode";
+import { getSiteUrl } from "@/lib/site-url";
 import "@/styles/globals.css";
 
 const atkinson = localFont({
@@ -18,9 +19,19 @@ const atkinson = localFont({
 const settings = getSiteSettings();
 
 export const metadata: Metadata = {
+  metadataBase: getSiteUrl(),
   title: { default: settings.shortName, template: `%s | ${settings.shortName}` },
   description: `${settings.name}: ${settings.motto}.`,
-  robots: isIndexable() ? { index: true, follow: true } : { index: false, follow: false },
+  applicationName: settings.shortName,
+  robots: isIndexable() ? { index: true, follow: true } : { index: false, follow: false, nocache: true },
+  openGraph: {
+    type: "website",
+    siteName: settings.name,
+    locale: "en_US",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: `${settings.name} logo and motto: ${settings.motto}` }],
+  },
+  twitter: { card: "summary_large_image" },
+  // No Organization structured data until MATCH's details are verified (brief section 10).
 };
 
 export const viewport: Viewport = {

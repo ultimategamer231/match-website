@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { getAboutPage, getSiteSettings, getTeam } from "@/lib/content";
 import type { Field } from "@/lib/content/schemas";
 import { PageBanner } from "@/components/layout/PageBanner";
@@ -11,10 +12,7 @@ import styles from "./page.module.css";
 
 const page = getAboutPage();
 
-export const metadata: Metadata = {
-  title: page.seo.title,
-  description: page.seo.description,
-};
+export const metadata: Metadata = pageMetadata({ title: page.seo.title, description: page.seo.description, path: "/about-us" });
 
 function FieldText({ field, className }: { field: Field; className?: string }) {
   return field.status === "approved" ? <p className={className}>{field.value}</p> : <Placeholder className={className}>{field.value}</Placeholder>;

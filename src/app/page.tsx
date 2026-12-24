@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { getHomePage, getLatestNews, getPrograms, getSiteSettings } from "@/lib/content";
 import { Hero } from "@/components/home/Hero";
 import { Welcome } from "@/components/home/Welcome";
@@ -11,10 +12,12 @@ import styles from "./page.module.css";
 
 const home = getHomePage();
 
-export const metadata: Metadata = {
-  title: { absolute: `${getSiteSettings().shortName} | ${home.seo.title}` },
+export const metadata: Metadata = pageMetadata({
+  title: `${getSiteSettings().shortName} | ${home.seo.title}`,
   description: home.seo.description,
-};
+  path: "/",
+  absoluteTitle: true,
+});
 
 export default function HomePage() {
   const settings = getSiteSettings();

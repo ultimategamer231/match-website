@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { getGetInvolvedPage, getPrograms } from "@/lib/content";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { FormPanel } from "@/components/forms/FormPanel";
@@ -10,7 +11,7 @@ import styles from "./page.module.css";
 
 const page = getGetInvolvedPage();
 
-export const metadata: Metadata = { title: page.seo.title, description: page.seo.description };
+export const metadata: Metadata = pageMetadata({ title: page.seo.title, description: page.seo.description, path: "/get-involved" });
 
 export default function GetInvolvedPage() {
   const { banner, volunteer, partner, support } = page;

@@ -1,6 +1,10 @@
 import { z } from "zod";
 import { forms, type FieldDef, type FormId } from "./definitions";
 
+// Zod would otherwise test whether it may compile code at run time, which the
+// Content Security Policy forbids (and the browser reports as a violation).
+z.config({ jitless: true });
+
 export type FormValues = Record<string, string>;
 export type FieldErrors = Record<string, string>;
 

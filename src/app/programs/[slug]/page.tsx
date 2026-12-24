@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { notFound } from "next/navigation";
 import { getNewsByCategory, getProgram, getProgramPage, getPrograms } from "@/lib/content";
 import { PageBanner } from "@/components/layout/PageBanner";
@@ -22,7 +23,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const program = getProgram((await params).slug);
-  return program ? { title: program.title, description: program.seoDescription } : {};
+  return program ? pageMetadata({ title: program.title, description: program.seoDescription, path: `/programs/${program.slug}` }) : {};
 }
 
 export default async function ProgramPage({ params }: Params) {

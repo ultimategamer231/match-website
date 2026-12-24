@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { getGalleryItems, getGalleryPage } from "@/lib/content";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { GalleryBrowser } from "@/components/gallery/GalleryBrowser";
@@ -7,7 +8,7 @@ import styles from "../listing.module.css";
 
 const page = getGalleryPage();
 
-export const metadata: Metadata = { title: page.seo.title, description: page.seo.description };
+export const metadata: Metadata = pageMetadata({ title: page.seo.title, description: page.seo.description, path: "/gallery" });
 
 export default function GalleryPage() {
   return (

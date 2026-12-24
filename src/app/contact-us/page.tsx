@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { getContactPage, getSiteSettings } from "@/lib/content";
 import type { Field } from "@/lib/content/schemas";
 import { PageBanner } from "@/components/layout/PageBanner";
@@ -11,7 +12,7 @@ import styles from "./page.module.css";
 
 const page = getContactPage();
 
-export const metadata: Metadata = { title: page.seo.title, description: page.seo.description };
+export const metadata: Metadata = pageMetadata({ title: page.seo.title, description: page.seo.description, path: "/contact-us" });
 
 const LONG_PLACEHOLDERS: Record<string, string> = {
   address: "[Official address, Liberia]",

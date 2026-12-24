@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import { getNewsPage, getNewsPosts } from "@/lib/content";
 import { PageBanner } from "@/components/layout/PageBanner";
 import { NewsBrowser } from "@/components/news/NewsBrowser";
@@ -8,7 +9,7 @@ import styles from "../listing.module.css";
 
 const page = getNewsPage();
 
-export const metadata: Metadata = { title: page.seo.title, description: page.seo.description };
+export const metadata: Metadata = pageMetadata({ title: page.seo.title, description: page.seo.description, path: "/news" });
 
 export default function NewsPage() {
   return (
